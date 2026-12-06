@@ -1,0 +1,13 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/kaprabua/public_html/
+    - /bin/cp assets/css/style.css $DEPLOYPATH/assets/css/
+    - /bin/cp assets/js/app.js $DEPLOYPATH/assets/js/
+    - /bin/cp assets/js/audio.js $DEPLOYPATH/assets/js/
+    - /bin/cp assets/js/i18n.js $DEPLOYPATH/assets/js/
+# index.html sengaja TIDAK ikut di-deploy: homepage yang live kemungkinan
+# dirender dinamis (CMS/PHP), jadi menimpa file statis bisa membekukan kontennya.
+# Perubahan subtitle tetap ikut live lewat i18n.js di atas.
+# Gambar di assets/images belum ada di repo (harus di-upload manual dulu),
+# jadi deploy gambar belum dicantumkan di sini.
