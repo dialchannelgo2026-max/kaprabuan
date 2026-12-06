@@ -1,0 +1,2147 @@
+<!DOCTYPE html>
+<html lang="su" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yayasan Pemangku Adat Kaprabuan Sumedang - Puseur Warisan Budaya Pasundan</title>
+  <meta name="description" content="Situs resmi Yayasan Pemangku Adat Kaprabuan Sumedang. Pelestarian Mahkota Binokasih, sajarah Pasundan, wirausaha adat, tur virtual, donasi transparansi pelestarian budaya, sarta reservasi tiket kunjungan.">
+  <meta name="keywords" content="Yayasan Pemangku Adat Kaprabuan Sumedang, Mahkota Binokasih, Prabu Geusan Ulun, Kujang, Gamelan Sari Oneng, Kewirausahaan Sunda, Donasi BRI Budaya">
+
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Core Style & Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo_kaprabuan.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Pattern Overlay -->
+  <div class="pattern-overlay"></div>
+
+  <!-- ==========================================================================
+       1. NAVIGATION BAR (CMS DYNAMIC MENU RENDERING)
+       ========================================================================== -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand-logo">
+        <img src="assets/images/logo_kaprabuan.png" alt="Logo Kaprabuan Sumedang Larang" class="brand-emblem">
+        <div class="brand-text-wrap">
+          <div class="brand-title" data-i18n="brand_title">KAPRABUAN SUMEDANG<span class="title-break"> LARANG</span></div>
+          <span class="brand-subtitle" data-i18n="brand_subtitle">Yayasan Pemangku Adat Sumedang</span>
+        </div>
+      </a>
+
+      <!-- CMS Dynamic Navigation Menus -->
+      <ul class="nav-menu">
+                  <li>
+            <a href="#beranda" class="nav-link active">
+              <span class="lang-text-su">Beranda</span>
+              <span class="lang-text-id" style="display: none;">Beranda</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#sejarah" class="nav-link ">
+              <span class="lang-text-su">Tatah Sejarah</span>
+              <span class="lang-text-id" style="display: none;">Jejak Sejarah</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#artefak" class="nav-link ">
+              <span class="lang-text-su">Kabuyutan &amp; Warta</span>
+              <span class="lang-text-id" style="display: none;">Kabuyutan &amp; Warta</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#video-dokumenter" class="nav-link ">
+              <span class="lang-text-su">Warta Video</span>
+              <span class="lang-text-id" style="display: none;">Dokumenter Video</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#wirausaha" class="nav-link ">
+              <span class="lang-text-su">Kewirausahaan</span>
+              <span class="lang-text-id" style="display: none;">Kewirausahaan</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#donasi" class="nav-link ">
+              <span class="lang-text-su">Donasi &amp; Dukungan</span>
+              <span class="lang-text-id" style="display: none;">Donasi &amp; Dukungan</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#virtual-tour" class="nav-link ">
+              <span class="lang-text-su">Tur Virtual</span>
+              <span class="lang-text-id" style="display: none;">Tur Virtual</span>
+            </a>
+          </li>
+                  <li>
+            <a href="#tiket" class="nav-link ">
+              <span class="lang-text-su">Tiket Kunjungan</span>
+              <span class="lang-text-id" style="display: none;">Tiket Kunjungan</span>
+            </a>
+          </li>
+              </ul>
+
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <div class="lang-toggle">
+          <button class="lang-btn active" data-lang="SU">SU</button>
+          <button class="lang-btn" data-lang="ID">ID</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <!-- Visitor Content Contribution Action -->
+        <button type="button" class="btn-kintun-nav" id="btn-open-submit-modal" title="Kintun Kontén Kabuyutan">
+          <i class="fas fa-feather-alt"></i> <span class="nav-kintun-text">Kintun Kontén</span>
+        </button>
+        <button type="button" class="btn-icon btn-track-nav" id="btn-open-track-modal" title="Lacak Status Kiriman Kontén">
+          <i class="fas fa-search"></i>
+        </button>
+
+        <button class="btn-icon" id="theme-toggle-btn" title="Ganti Mode Poek/Cangang">
+          <i class="fas fa-sun"></i>
+        </button>
+
+        <!-- Mobile Drawer Toggle -->
+        <button class="mobile-toggle" aria-label="Buka Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       2. HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="beranda">
+    <!-- Dynamic Background Image Slider -->
+    <div class="hero-bg-slider">
+              <div class="hero-bg-slide active" style="background-image: linear-gradient(180deg, rgba(7,23,18,0.5) 0%, rgba(7,23,18,0.92) 100%), url('assets/images/hero_palace.png');"></div>
+              <div class="hero-bg-slide " style="background-image: linear-gradient(180deg, rgba(7,23,18,0.5) 0%, rgba(7,23,18,0.92) 100%), url('assets/images/kujang.png');"></div>
+              <div class="hero-bg-slide " style="background-image: linear-gradient(180deg, rgba(7,23,18,0.5) 0%, rgba(7,23,18,0.92) 100%), url('uploads/hero/hero_1790998817_742.png');"></div>
+          </div>
+
+    <div class="container">
+      <div class="hero-content">
+                  <div class="hero-text-slide active" data-slide-index="0">
+            <div class="hero-badge">
+              <i class="fas fa-crown"></i> 
+              <span class="lang-text-su">YAYASAN PEMANGKU ADAT KAPRABUAN SUMEDANG</span>
+              <span class="lang-text-id" style="display:none;">YAYASAN PEMANGKU ADAT KAPRABUAN SUMEDANG</span>
+            </div>
+            <h1 class="hero-title text-gradient">
+              <span class="lang-text-su">Ngamumule Warisan Luhung Kaprabuan Sumedang Larang</span>
+              <span class="lang-text-id" style="display:none;">Melestarikan Warisan Agung Kaprabuan Sumedang Larang</span>
+            </h1>
+            <p class="hero-subtitle">
+              <span class="lang-text-su">Kagungan kabudayaan Sunda nu ngagungkeun falsafah Insun Medal Insun Madangan, Silih Asah, Silih Asih, jeung Silih Asuh. Wilujeng sumping di puseur sajarah sarta wirausaha adat Pasundan.</span>
+              <span class="lang-text-id" style="display:none;">Kekayaan kebudayaan Sunda yang mengagungkan falsafah Insun Medal Insun Madangan, Silih Asah, Silih Asih, dan Silih Asuh. Selamat datang di pusat sejarah dan wirausaha adat Pasundan.</span>
+            </p>
+          </div>
+                  <div class="hero-text-slide " data-slide-index="1">
+            <div class="hero-badge">
+              <i class="fas fa-crown"></i> 
+              <span class="lang-text-su">PUSAKA &amp; ARTEFAK KABUYUTAN</span>
+              <span class="lang-text-id" style="display:none;">PUSAKA &amp; ARTEFAK KABUYUTAN</span>
+            </div>
+            <h1 class="hero-title text-gradient">
+              <span class="lang-text-su">Mahkota Emas Binokasih &amp; Artefak Pusaka Pasundan</span>
+              <span class="lang-text-id" style="display:none;">Mahkota Emas Binokasih &amp; Artefak Pusaka Pasundan</span>
+            </h1>
+            <p class="hero-subtitle">
+              <span class="lang-text-su">Nyimpen sarta ngaraksa leuwih ti 180+ artefak pusaka asli karuhun Pasundan ti jaman Karaton Sunda jeung Sumedang Larang.</span>
+              <span class="lang-text-id" style="display:none;">Menyimpan dan merawat lebih dari 180+ artefak pusaka asli leluhur Pasundan dari era Kerajaan Sunda dan Sumedang Larang.</span>
+            </p>
+          </div>
+                  <div class="hero-text-slide " data-slide-index="2">
+            <div class="hero-badge">
+              <i class="fas fa-crown"></i> 
+              <span class="lang-text-su">YAYASAN PEMANGKU ADAT KAPRABUAN SUMEDANG</span>
+              <span class="lang-text-id" style="display:none;">YAYASAN PEMANGKU ADAT KAPRABUAN SUMEDANG</span>
+            </div>
+            <h1 class="hero-title text-gradient">
+              <span class="lang-text-su">Tugu Binokasih</span>
+              <span class="lang-text-id" style="display:none;">-</span>
+            </h1>
+            <p class="hero-subtitle">
+              <span class="lang-text-su">Tugu Binokasih mangrupa salah sahiji tenger atawa ikon sajarah di Sumedang, Jawa Barat, anu jadi lambang kajayaan Kerajaan Sunda</span>
+              <span class="lang-text-id" style="display:none;">-</span>
+            </p>
+          </div>
+        
+        <div class="hero-cta">
+          <a href="#tiket" class="btn-primary">
+            <i class="fas fa-ticket-alt"></i> <span data-i18n="btn_tiket">Pesan Tiket Kunjungan</span>
+          </a>
+          <a href="#donasi" class="btn-secondary">
+            <i class="fas fa-hand-holding-heart"></i> <span data-i18n="btn_donasi">Donasi Pelestarian Budaya</span>
+          </a>
+          <a href="#virtual-tour" class="btn-secondary">
+            <i class="fas fa-vr-cardboard"></i> <span data-i18n="btn_virtual">Jelajah Tur Virtual 360°</span>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>180+</h3>
+            <p data-i18n="stat_artefak">Artefak Kabuyutan</p>
+          </div>
+          <div class="stat-item">
+            <h3>600+</h3>
+            <p data-i18n="stat_tahun">Tahun Sajarah</p>
+          </div>
+          <div class="stat-item">
+            <h3>95K+</h3>
+            <p data-i18n="stat_pengunjung">Pelesir Satangtung</p>
+          </div>
+        </div>
+
+                  <div class="hero-slider-controls">
+            <button class="hero-slider-prev" id="hero-prev-btn" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+            <div class="hero-slider-dots" id="hero-dots-container">
+                              <button class="hero-dot active" data-slide="0"></button>
+                              <button class="hero-dot " data-slide="1"></button>
+                              <button class="hero-dot " data-slide="2"></button>
+                          </div>
+            <button class="hero-slider-next" id="hero-next-btn" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+          </div>
+              </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. SEJARAH SECTION
+       ========================================================================== -->
+  <section id="sejarah" class="container">
+    <div style="text-align: center;">
+      <div class="section-tag" data-i18n="sec_sejarah_tag">TATAH KANA WAKTU</div>
+      <h2 class="section-title text-gradient" data-i18n="sec_sejarah_title">Lalampahan Sajarah Kaprabuan</h2>
+      <p class="section-desc" style="margin: 0 auto 3rem;" data-i18n="sec_sejarah_desc">Tingkatan sajarah Kaprabuan Sumedang Larang ti era Pangeran Santri jeung Prabu Geusan Ulun dugi ka Yayasan Pemangku Adat ayeuna.</p>
+    </div>
+
+    <div class="timeline-container">
+              <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1578 M</div>
+            <h4>
+              <span class="lang-text-su">Serah Terima Mahkota Binokasih (1578 M)</span>
+              <span class="lang-text-id" style="display:none;">Serah Terima Mahkota Binokasih (1578 M)</span>
+            </h4>
+            <p>
+              <span class="lang-text-su">Empat Patih Pajajaran (Nalendra) nyerahkeun Mahkota Emas Binokasih Sanghyang Pake ka Prabu Geusan Ulun di Sumedang Larang salaku penerus lekeur Karaton Sunda.</span>
+              <span class="lang-text-id" style="display:none;">Empat Patih Pajajaran (Nalendra) menyerahkan Mahkota Emas Binokasih Sanghyang Pake kepada Prabu Geusan Ulun di Sumedang Larang sebagai penerus legitimasi Kerajaan Sunda.</span>
+            </p>
+          </div>
+        </div>
+              <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">1600 M</div>
+            <h4>
+              <span class="lang-text-su">Palsafah Insun Medal Insun Madangan</span>
+              <span class="lang-text-id" style="display:none;">Falsafah Insun Medal Insun Madangan</span>
+            </h4>
+            <p>
+              <span class="lang-text-su">Pituduh jeung piwuruk karuhun Sumedang Larang pikeun ngajadi cahaya nyaangan kahirupan masyarakat ku kabajikan jeung elmu pangaweruh.</span>
+              <span class="lang-text-id" style="display:none;">Panduan dan ajaran leluhur Sumedang Larang untuk menjadi cahaya penerang kehidupan masyarakat melalui kebajikan dan ilmu pengetahuan.</span>
+            </p>
+          </div>
+        </div>
+              <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-year">2026 M</div>
+            <h4>
+              <span class="lang-text-su">Yayasan Pemangku Adat Kaprabuan</span>
+              <span class="lang-text-id" style="display:none;">Yayasan Pemangku Adat Kaprabuan</span>
+            </h4>
+            <p>
+              <span class="lang-text-su">Wadah ngamumule, ngalestarikeun artefak kabuyutan, ngabina wirausaha adat, sarta muka panto Kaprabuan pikeun edukasi generasi ngora.</span>
+              <span class="lang-text-id" style="display:none;">Wadah pelestarian artefak pusaka, pembinaan wirausaha adat, serta edukasi generasi muda Pasundan.</span>
+            </p>
+          </div>
+        </div>
+          </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. GALERI KABUYUTAN & WARTA KAPRABUAN (DYNAMIC CMS DATA)
+       ========================================================================== -->
+  <section id="artefak" style="background: var(--bg-surface); padding: 5rem 0;">
+    <!-- Compatibility anchors for external links and old bookmarks -->
+    <div id="kabuyutan" style="position: relative; top: -90px; visibility: hidden;"></div>
+    <div id="warta" style="position: relative; top: -90px; visibility: hidden;"></div>
+
+    <div class="container">
+      <div style="text-align: center;">
+        <div class="section-tag" data-i18n="sec_artefak_tag">
+          <i class="fas fa-landmark"></i> 
+          <span class="lang-text-su">GALERI KABUYUTAN & WARTA KAPRABUAN</span>
+          <span class="lang-text-id" style="display:none;">GALERI KABUYUTAN & WARTA KERATON</span>
+        </div>
+        <h2 class="section-title text-gradient" data-i18n="sec_artefak_title">
+          <span class="lang-text-su">Warisan Pusaka & Warta Kabuyutan</span>
+          <span class="lang-text-id" style="display:none;">Warisan Pusaka & Warta Kabuyutan</span>
+        </h2>
+        <p class="section-desc" style="margin: 0 auto 2.25rem;" data-i18n="sec_artefak_desc">
+          <span class="lang-text-su">Puseur koléksi artefak pusaka luluhur, naskah kuno, sarta warta kagiatan pelestarian budaya di Kaprabuan Sumedang Larang.</span>
+          <span class="lang-text-id" style="display:none;">Pusat koleksi artefak pusaka leluhur, naskah kuno, serta warta kegiatan pelestarian budaya di Kaprabuan Sumedang Larang.</span>
+        </p>
+      </div>
+
+      <!-- Master Sub-Navigation Tabs Switcher -->
+      <div class="kabuyutan-master-tabs" style="display: flex; justify-content: center; gap: 0.65rem; margin-bottom: 2.75rem; flex-wrap: wrap;">
+        <button type="button" class="kabuyutan-tab-btn active" data-target="all" style="padding: 0.55rem 1.4rem; border-radius: 50px; border: 1px solid var(--border-gold); background: var(--gold-primary); color: #071712; font-weight: 700; font-size: 0.88rem; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 4px 14px rgba(212,175,55,0.3);">
+          <i class="fas fa-th-large"></i> 
+          <span class="lang-text-su">Sadayana (Pusaka & Warta)</span>
+          <span class="lang-text-id" style="display:none;">Semua (Pusaka & Warta)</span>
+        </button>
+        <button type="button" class="kabuyutan-tab-btn" data-target="artefak" style="padding: 0.55rem 1.4rem; border-radius: 50px; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.06); color: var(--text-main); font-weight: 600; font-size: 0.88rem; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 0.5rem;">
+          <i class="fas fa-shield-alt"></i> 
+          <span class="lang-text-su">Koleksi Pusaka & Artefak (3)</span>
+          <span class="lang-text-id" style="display:none;">Koleksi Pusaka & Artefak (3)</span>
+        </button>
+        <button type="button" class="kabuyutan-tab-btn" data-target="warta" style="padding: 0.55rem 1.4rem; border-radius: 50px; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.06); color: var(--text-main); font-weight: 600; font-size: 0.88rem; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 0.5rem;">
+          <i class="fas fa-newspaper"></i> 
+          <span class="lang-text-su">Warta & Berita (5)</span>
+          <span class="lang-text-id" style="display:none;">Warta & Berita (5)</span>
+        </button>
+      </div>
+
+      <!-- SUBSECTION 1: KOLEKSI ARTEFAK & PUSAKA -->
+      <div id="kabuyutan-artefak-block" class="kabuyutan-content-block">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <h3 style="font-family: var(--font-heading); color: var(--gold-light); font-size: 1.4rem; margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+              <i class="fas fa-shield-alt"></i> 
+              <span class="lang-text-su">Koleksi Artefak & Pusaka Karaton</span>
+              <span class="lang-text-id" style="display:none;">Koleksi Artefak & Pusaka Keraton</span>
+            </h3>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">
+              <span class="lang-text-su">Pusaka tilaran luluhur Prabu Geusan Ulun & Karaton Sumedang Larang</span>
+              <span class="lang-text-id" style="display:none;">Pusaka peninggalan leluhur Prabu Geusan Ulun & Keraton Sumedang Larang</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="filter-bar" style="margin-bottom: 2rem;">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter_all">Sadayana</button>
+          <button class="filter-btn" data-filter="senjata" data-i18n="filter_senjata">Senjata Pusaka</button>
+          <button class="filter-btn" data-filter="naskah" data-i18n="filter_naskah">Manuskrip Lontar</button>
+          <button class="filter-btn" data-filter="busana" data-i18n="filter_busana">Busana Karaton</button>
+          <button class="filter-btn" data-filter="alat" data-i18n="filter_alat">Alat Musik</button>
+        </div>
+
+        <div class="artifact-grid">
+                      <div class="artifact-card" data-category="senjata" data-desc-su="Senjata pusaka lambang kahormatan jeung kawibawaan Raja Sumedang Larang nu dijieun ti logam pilihan." data-desc-id="Senjata pusaka lambang kehormatan dan kewibawaan Raja Sumedang Larang yang terbuat dari logam pilihan.">
+              <div class="artifact-img-wrap">
+                <span class="artifact-tag">
+                  <span class="lang-text-su">Senjata Pusaka</span>
+                  <span class="lang-text-id" style="display:none;">Senjata Pusaka</span>
+                </span>
+                <img src="assets/images/kujang.png" alt="Kujang Ciung Emas Sumedang">
+              </div>
+              <div class="artifact-body">
+                <div>
+                  <h3 class="artifact-title">
+                    <span class="lang-text-su">Kujang Ciung Emas Sumedang</span>
+                    <span class="lang-text-id" style="display:none;">Kujang Ciung Emas Sumedang</span>
+                  </h3>
+                  <p class="artifact-desc">
+                    <span class="lang-text-su">Senjata pusaka lambang kahormatan jeung kawibawaan Raja Sumedang Larang nu dijieun ti logam pilihan.</span>
+                    <span class="lang-text-id" style="display:none;">Senjata pusaka lambang kehormatan dan kewibawaan Raja Sumedang Larang yang terbuat dari logam pilihan.</span>
+                  </p>
+
+                  <!-- Source Credit & Link -->
+                  <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px dashed rgba(212,175,55,0.2);">
+                    <div>
+                      <i class="fas fa-camera" style="color: var(--gold-light);"></i> 
+                      <span class="lang-text-su">Sumber Gambar:</span><span class="lang-text-id" style="display:none;">Sumber Foto:</span> 
+                      <strong>Disparbudpora Sumedang / Museum Prabu Geusan Ulun</strong>
+                    </div>
+                                          <div style="margin-top: 0.2rem;">
+                        <i class="fas fa-newspaper" style="color: var(--gold-light);"></i> 
+                        <a href="https://kebudayaan.kemdikbud.go.id" target="_blank" rel="noopener" style="color: var(--gold-light); text-decoration: underline;">
+                          <span class="lang-text-su">Sumber Artikel & Berita</span><span class="lang-text-id" style="display:none;">Sumber Artikel & Berita</span> <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i>
+                        </a>
+                      </div>
+                                      </div>
+                </div>
+                <div class="artifact-footer">
+                  <span style="font-size: 0.8rem; color: var(--gold-light);">
+                    <i class="fas fa-landmark"></i> 
+                    <span class="lang-text-su">Abad ka-16</span>
+                    <span class="lang-text-id" style="display:none;">Abad ke-16</span>
+                  </span>
+                  <a href="#" class="btn-secondary btn-artifact-detail" 
+                     data-image-source="Disparbudpora Sumedang / Museum Prabu Geusan Ulun" 
+                     data-article-source="https://kebudayaan.kemdikbud.go.id" 
+                     style="padding: 0.4rem 1rem; font-size: 0.8rem;">Lihat Detail</a>
+                </div>
+              </div>
+            </div>
+                      <div class="artifact-card" data-category="naskah" data-desc-su="Manuskrip kuno Sunda nu nyatet silsilah raja-raja sarta piwuruk hirup jaman Kaprabuan." data-desc-id="Manuskrip kuno Sunda yang mencatat silsilah raja-raja serta ajaran hidup jaman Kaprabuan.">
+              <div class="artifact-img-wrap">
+                <span class="artifact-tag">
+                  <span class="lang-text-su">Manuskrip Lontar</span>
+                  <span class="lang-text-id" style="display:none;">Manuskrip Lontar</span>
+                </span>
+                <img src="assets/images/kujang.png" alt="Naskah Lontar Waranggana">
+              </div>
+              <div class="artifact-body">
+                <div>
+                  <h3 class="artifact-title">
+                    <span class="lang-text-su">Naskah Lontar Waranggana</span>
+                    <span class="lang-text-id" style="display:none;">Naskah Lontar Waranggana</span>
+                  </h3>
+                  <p class="artifact-desc">
+                    <span class="lang-text-su">Manuskrip kuno Sunda nu nyatet silsilah raja-raja sarta piwuruk hirup jaman Kaprabuan.</span>
+                    <span class="lang-text-id" style="display:none;">Manuskrip kuno Sunda yang mencatat silsilah raja-raja serta ajaran hidup jaman Kaprabuan.</span>
+                  </p>
+
+                  <!-- Source Credit & Link -->
+                  <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px dashed rgba(212,175,55,0.2);">
+                    <div>
+                      <i class="fas fa-camera" style="color: var(--gold-light);"></i> 
+                      <span class="lang-text-su">Sumber Gambar:</span><span class="lang-text-id" style="display:none;">Sumber Foto:</span> 
+                      <strong>Disparbudpora Sumedang / Museum Prabu Geusan Ulun</strong>
+                    </div>
+                                          <div style="margin-top: 0.2rem;">
+                        <i class="fas fa-newspaper" style="color: var(--gold-light);"></i> 
+                        <a href="https://kebudayaan.kemdikbud.go.id" target="_blank" rel="noopener" style="color: var(--gold-light); text-decoration: underline;">
+                          <span class="lang-text-su">Sumber Artikel & Berita</span><span class="lang-text-id" style="display:none;">Sumber Artikel & Berita</span> <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i>
+                        </a>
+                      </div>
+                                      </div>
+                </div>
+                <div class="artifact-footer">
+                  <span style="font-size: 0.8rem; color: var(--gold-light);">
+                    <i class="fas fa-landmark"></i> 
+                    <span class="lang-text-su">Aksara Sunda Kuno</span>
+                    <span class="lang-text-id" style="display:none;">Aksara Sunda Kuno</span>
+                  </span>
+                  <a href="#" class="btn-secondary btn-artifact-detail" 
+                     data-image-source="Disparbudpora Sumedang / Museum Prabu Geusan Ulun" 
+                     data-article-source="https://kebudayaan.kemdikbud.go.id" 
+                     style="padding: 0.4rem 1rem; font-size: 0.8rem;">Lihat Detail</a>
+                </div>
+              </div>
+            </div>
+                      <div class="artifact-card" data-category="busana" data-desc-su="Mahkota Binokasih didesain sedemikian rupa hingga memiliki komponen yang mewakili tiga peranan di Kerajaan Sunda yaitu Rama, Ratu/Prabu, dan Resi. Menurut penjelasannya, Rama adalah kelompok pemimpin spiritual atau rohaniawan yang menjaga nilai-nilai adat, agama, dan juga kebijaksaaan. Posisinya ada di bagian atas mahkota, berbentuk stupa dengan ornamen yang didominasi bunga teratai. Desain tersebut melambangkan karakteristik kepemimpinan seseorang yang memiliki kebijaksanaan dan memancarkan keindahan sekaligus manfaat bagi orang lain." data-desc-id="Mahkota Binokasih didesain sedemikian rupa hingga memiliki komponen yang mewakili tiga peranan di Kerajaan Sunda yaitu Rama, Ratu/Prabu, dan Resi. Menurut penjelasannya, Rama adalah kelompok pemimpin spiritual atau rohaniawan yang menjaga nilai-nilai adat, agama, dan juga kebijaksaaan. Posisinya ada di bagian atas mahkota, berbentuk stupa dengan ornamen yang didominasi bunga teratai. Desain tersebut melambangkan karakteristik kepemimpinan seseorang yang memiliki kebijaksanaan dan memancarkan keindahan sekaligus manfaat bagi orang lain.">
+              <div class="artifact-img-wrap">
+                <span class="artifact-tag">
+                  <span class="lang-text-su">Busana Keraton</span>
+                  <span class="lang-text-id" style="display:none;">Busana Keraton</span>
+                </span>
+                <img src="uploads/artefak/art_1790995748_842.png" alt="Mahkota Binokasih">
+              </div>
+              <div class="artifact-body">
+                <div>
+                  <h3 class="artifact-title">
+                    <span class="lang-text-su">Mahkota Binokasih</span>
+                    <span class="lang-text-id" style="display:none;">Mahkota Binokasih</span>
+                  </h3>
+                  <p class="artifact-desc">
+                    <span class="lang-text-su">Mahkota Binokasih didesain sedemikian rupa hingga memiliki komponen yang mewakili tiga peranan di Kerajaan Sunda yaitu Rama, Ratu/Prabu, dan Resi. Menurut penjelasannya, Rama adalah kelompok pemimpin spiritual atau rohaniawan yang menjaga nilai-nilai adat, agama, dan juga kebijaksaaan. Posisinya ada di bagian atas mahkota, berbentuk stupa dengan ornamen yang didominasi bunga teratai. Desain tersebut melambangkan karakteristik kepemimpinan seseorang yang memiliki kebijaksanaan dan memancarkan keindahan sekaligus manfaat bagi orang lain.</span>
+                    <span class="lang-text-id" style="display:none;">Mahkota Binokasih didesain sedemikian rupa hingga memiliki komponen yang mewakili tiga peranan di Kerajaan Sunda yaitu Rama, Ratu/Prabu, dan Resi. Menurut penjelasannya, Rama adalah kelompok pemimpin spiritual atau rohaniawan yang menjaga nilai-nilai adat, agama, dan juga kebijaksaaan. Posisinya ada di bagian atas mahkota, berbentuk stupa dengan ornamen yang didominasi bunga teratai. Desain tersebut melambangkan karakteristik kepemimpinan seseorang yang memiliki kebijaksanaan dan memancarkan keindahan sekaligus manfaat bagi orang lain.</span>
+                  </p>
+
+                  <!-- Source Credit & Link -->
+                  <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.6rem; padding-top: 0.5rem; border-top: 1px dashed rgba(212,175,55,0.2);">
+                    <div>
+                      <i class="fas fa-camera" style="color: var(--gold-light);"></i> 
+                      <span class="lang-text-su">Sumber Gambar:</span><span class="lang-text-id" style="display:none;">Sumber Foto:</span> 
+                      <strong>Disparbudpora Sumedang / Museum Prabu Geusan Ulun</strong>
+                    </div>
+                                          <div style="margin-top: 0.2rem;">
+                        <i class="fas fa-newspaper" style="color: var(--gold-light);"></i> 
+                        <a href="https://kebudayaan.kemdikbud.go.id" target="_blank" rel="noopener" style="color: var(--gold-light); text-decoration: underline;">
+                          <span class="lang-text-su">Sumber Artikel & Berita</span><span class="lang-text-id" style="display:none;">Sumber Artikel & Berita</span> <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i>
+                        </a>
+                      </div>
+                                      </div>
+                </div>
+                <div class="artifact-footer">
+                  <span style="font-size: 0.8rem; color: var(--gold-light);">
+                    <i class="fas fa-landmark"></i> 
+                    <span class="lang-text-su">Abad Ke 14</span>
+                    <span class="lang-text-id" style="display:none;">-</span>
+                  </span>
+                  <a href="#" class="btn-secondary btn-artifact-detail" 
+                     data-image-source="Disparbudpora Sumedang / Museum Prabu Geusan Ulun" 
+                     data-article-source="https://kebudayaan.kemdikbud.go.id" 
+                     style="padding: 0.4rem 1rem; font-size: 0.8rem;">Lihat Detail</a>
+                </div>
+              </div>
+            </div>
+                  </div>
+      </div>
+
+      <!-- DECORATIVE DIVIDER BETWEEN ARTEFAK & WARTA -->
+      <div id="kabuyutan-divider" class="kabuyutan-divider" style="margin: 4rem auto; text-align: center; position: relative;">
+        <div style="height: 1px; background: linear-gradient(90deg, transparent, rgba(212,175,55,0.4), var(--border-gold), rgba(212,175,55,0.4), transparent);"></div>
+        <div style="display: inline-block; background: var(--bg-surface); padding: 0 1.5rem; margin-top: -12px; position: relative; color: var(--gold-light); font-size: 0.95rem;">
+          <i class="fas fa-crown" style="margin-right: 4px;"></i> <span style="font-family: var(--font-royal); font-size: 0.75rem; letter-spacing: 2px;">KAPRABUAN SUMEDANG LARANG</span>
+        </div>
+      </div>
+
+      <!-- SUBSECTION 2: WARTA SUNDA & BERITA -->
+      <div id="kabuyutan-warta-block" class="kabuyutan-content-block">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
+          <div>
+            <h3 style="font-family: var(--font-heading); color: var(--gold-light); font-size: 1.4rem; margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+              <i class="fas fa-newspaper"></i> 
+              <span class="lang-text-su">Warta Sunda & Kagiatan Terkini</span>
+              <span class="lang-text-id" style="display:none;">Warta & Berita Terkini Keraton</span>
+            </h3>
+            <span style="font-size: 0.82rem; color: var(--text-muted);">
+              <span class="lang-text-su">Kabar kagiatan adat, paméran pusaka, sarta kabar pelestarian budaya</span>
+              <span class="lang-text-id" style="display:none;">Kabar kegiatan adat, pameran pusaka, serta berita pelestarian budaya</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="warta-filters" style="display: flex; justify-content: flex-start; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 2rem;">
+          <button type="button" class="warta-filter-btn active" data-filter="all" style="padding: 0.45rem 1.15rem; border-radius: 50px; border: 1px solid var(--border-gold); background: var(--gold-primary); color: #071712; font-weight: 600; font-size: 0.85rem; cursor: pointer; transition: var(--transition);">
+            <span class="lang-text-su">Sadayana</span>
+            <span class="lang-text-id" style="display:none;">Semua</span>
+          </button>
+          <button type="button" class="warta-filter-btn" data-filter="Upacara Adat" style="padding: 0.45rem 1.15rem; border-radius: 50px; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.05); color: var(--text-main); font-weight: 500; font-size: 0.85rem; cursor: pointer; transition: var(--transition);">
+            Upacara Adat
+          </button>
+          <button type="button" class="warta-filter-btn" data-filter="Seni & Budaya" style="padding: 0.45rem 1.15rem; border-radius: 50px; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.05); color: var(--text-main); font-weight: 500; font-size: 0.85rem; cursor: pointer; transition: var(--transition);">
+            Seni & Budaya
+          </button>
+          <button type="button" class="warta-filter-btn" data-filter="Cagar Budaya" style="padding: 0.45rem 1.15rem; border-radius: 50px; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.05); color: var(--text-main); font-weight: 500; font-size: 0.85rem; cursor: pointer; transition: var(--transition);">
+            Cagar Budaya
+          </button>
+          <button type="button" class="warta-filter-btn" data-filter="Wirausaha Adat" style="padding: 0.45rem 1.15rem; border-radius: 50px; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.05); color: var(--text-main); font-weight: 500; font-size: 0.85rem; cursor: pointer; transition: var(--transition);">
+            Wirausaha Adat
+          </button>
+        </div>
+
+        <!-- Warta Cards Grid -->
+        <div id="warta-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.75rem;">
+                                    <article class="warta-card card" data-category="Kagiatan Karaton" style="margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-md); transition: var(--transition);">
+                <!-- Hidden Full Contents for Safe Modal Loading -->
+                <div class="warta-full-content-su" style="display: none;">Sumanget babagi deui nyapa warga Kelurahan Situ. Yayasan Pemangku Adat Kaprabuan Sumedang Larang gawé bareng jeung warga Hegarmanah suksés ngayakeun deui kagiatan rutin &quot;Jumat Berkah Babagi&quot; anu saméméhna sempat eureun heula (13/11/2026).<br />
+Ieu léngkah téh jadi eunteung tina upaya ngariksa warisan ajén-inajén kapadulian sosial anu diwariskeun ku para Pangéran Sumedang di jaman baheula. Laksanana ieu kagiatan ogé lumangsung lungsur-langsar berkat pangrojong pinuh ti aparatur Kelurahan Situ, utamana Lurah Situ, Bapa Hulaemi, S.Sos., anu ngabagéakeun kalayan hadé kana ieu inisiatif kolaboratif.<br />
+Pihak panata calagara katut aparatur satempat miharep, ieu gerakan kahadéan téh terus lumangsung sarta sumebar ka unggal RW di wilayah Kelurahan Situ, sangkan mangpaatna bisa karasa leuwih walatra ku sakumna lapisan masarakat.</div>
+                <div class="warta-full-content-id" style="display: none;">Semangat berbagi kembali menyapa warga Kelurahan Situ. Yayasan Pemangku Adat Kaprabuan Sumedang Larang bersinergi dengan warga Hegarmanah sukses menggelar kembali agenda rutin &quot;Jumat Berkah Berbagi&quot; yang sebelumnya sempat vakum (13/11/2026).<br />
+<br />
+Langkah ini menjadi cerminan upaya merawat warisan nilai kepedulian sosial yang diwariskan oleh para Pangeran Sumedang di masa lampau. Pelaksanaan kegiatan pun berjalan lancar berkat dukungan penuh dari aparatur Kelurahan Situ, terutama Lurah Situ Hulaemi S. Sos yang menyambut positif inisiatif kolaboratif ini.<br />
+<br />
+Pihak penyelenggara dan aparatur setempat berharap, gerakan kebaikan ini terus bergulir dan merambah ke tiap-tiap RW di wilayah Kelurahan Situ, sehingga manfaatnya dapat dirasakan lebih merata oleh seluruh lapisan warga.</div>
+
+                <!-- Image Wrap -->
+                <div class="warta-img-wrap" style="position: relative; width: 100%; height: 200px; overflow: hidden; background: #071712; cursor: pointer;">
+                  <img src="uploads/warta/warta_1794760849_891.jpg" alt="Jumat Berkah Babagi" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;" class="warta-img" onerror="this.src='assets/images/hero_palace.png';">
+                  
+                  <!-- Category Badge (Top Left) -->
+                  <span style="position: absolute; top: 12px; left: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                    <span class="lang-text-su">Kagiatan Karaton</span>
+                    <span class="lang-text-id" style="display:none;">Kegiatan Keraton</span>
+                  </span>
+
+                  <!-- Multi-Photo Gallery Badge (Top Right) -->
+                                      <span style="position: absolute; top: 12px; right: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                      <i class="fas fa-images"></i> 8 Foto
+                    </span>
+                  
+                  <!-- Video Indicator Badge (Bottom Left) -->
+                                      <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(229,62,62,0.9); color: #FFF; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 50px; backdrop-filter: blur(4px);">
+                      <i class="fas fa-play"></i> Video
+                    </span>
+                                  </div>
+
+                <!-- Content Body -->
+                <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
+                  <!-- Meta Info -->
+                  <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--text-muted); margin-bottom: 0.6rem;">
+                    <span><i class="fas fa-calendar-alt" style="color: var(--gold-light);"></i> 13 Nov 2026</span>
+                    <span><i class="fas fa-user-edit" style="color: var(--gold-light);"></i> Humas Kaprabuan</span>
+                  </div>
+
+                  <!-- Title -->
+                  <h3 class="warta-title" style="font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.35; margin-bottom: 0.6rem; color: #FFF; cursor: pointer;">
+                    <span class="lang-text-su">Jumat Berkah Babagi</span>
+                    <span class="lang-text-id" style="display:none;">Jumat Berkah Berbagi</span>
+                  </h3>
+
+                  <!-- Excerpt -->
+                  <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem; flex: 1;">
+                    <span class="lang-text-su">Sumanget babagi deui nyapa warga Kelurahan Situ. Yayasan Pemangku Adat Kaprabuan Sumedang Larang gawé bareng jeung warga Hegarmanah suksés</span>
+                    <span class="lang-text-id" style="display:none;">Semangat berbagi kembali menyapa warga Kelurahan Situ. Yayasan Pemangku Adat Kaprabuan Sumedang Larang bersinergi dengan warga Hegarmanah sukses</span>
+                  </p>
+
+                  <!-- Read Action Button -->
+                  <button type="button" class="btn btn-secondary btn-read-warta" 
+                    data-id="13"
+                    data-title-su="Jumat Berkah Babagi"
+                    data-title-id="Jumat Berkah Berbagi"
+                    data-category-su="Kagiatan Karaton"
+                    data-category-id="Kegiatan Keraton"
+                    data-date="13 Nov 2026"
+                    data-author="Humas Kaprabuan"
+                    data-source="Humas Kaprabuan Sumedang Larang"
+                    data-image="uploads/warta/warta_1794760849_891.jpg"
+                    data-gallery="[&quot;uploads\/warta\/warta_gal_1794760850_8008_0.jpg&quot;,&quot;uploads\/warta\/warta_gal_1794760850_8557_1.jpg&quot;,&quot;uploads\/warta\/warta_gal_1794760850_4849_2.jpg&quot;,&quot;uploads\/warta\/warta_gal_1794760850_1933_3.jpg&quot;,&quot;uploads\/warta\/warta_gal_1794760850_6962_4.jpg&quot;,&quot;uploads\/warta\/warta_gal_1794760850_1582_5.jpg&quot;,&quot;uploads\/warta\/warta_gal_1794760850_4793_6.jpg&quot;]"
+                    data-video="uploads/warta/warta_vid_1794764156_108.mp4"
+                    data-content-su="Sumanget babagi deui nyapa warga Kelurahan Situ. Yayasan Pemangku Adat Kaprabuan Sumedang Larang gawé bareng jeung warga Hegarmanah suksés ngayakeun deui kagiatan rutin &quot;Jumat Berkah Babagi&quot; anu saméméhna sempat eureun heula (13/11/2026).
+Ieu léngkah téh jadi eunteung tina upaya ngariksa warisan ajén-inajén kapadulian sosial anu diwariskeun ku para Pangéran Sumedang di jaman baheula. Laksanana ieu kagiatan ogé lumangsung lungsur-langsar berkat pangrojong pinuh ti aparatur Kelurahan Situ, utamana Lurah Situ, Bapa Hulaemi, S.Sos., anu ngabagéakeun kalayan hadé kana ieu inisiatif kolaboratif.
+Pihak panata calagara katut aparatur satempat miharep, ieu gerakan kahadéan téh terus lumangsung sarta sumebar ka unggal RW di wilayah Kelurahan Situ, sangkan mangpaatna bisa karasa leuwih walatra ku sakumna lapisan masarakat."
+                    data-content-id="Semangat berbagi kembali menyapa warga Kelurahan Situ. Yayasan Pemangku Adat Kaprabuan Sumedang Larang bersinergi dengan warga Hegarmanah sukses menggelar kembali agenda rutin &quot;Jumat Berkah Berbagi&quot; yang sebelumnya sempat vakum (13/11/2026).
+
+Langkah ini menjadi cerminan upaya merawat warisan nilai kepedulian sosial yang diwariskan oleh para Pangeran Sumedang di masa lampau. Pelaksanaan kegiatan pun berjalan lancar berkat dukungan penuh dari aparatur Kelurahan Situ, terutama Lurah Situ Hulaemi S. Sos yang menyambut positif inisiatif kolaboratif ini.
+
+Pihak penyelenggara dan aparatur setempat berharap, gerakan kebaikan ini terus bergulir dan merambah ke tiap-tiap RW di wilayah Kelurahan Situ, sehingga manfaatnya dapat dirasakan lebih merata oleh seluruh lapisan warga."
+                    style="width: 100%; justify-content: center; font-size: 0.82rem; padding: 0.5rem 1rem;">
+                    <i class="fas fa-book-open"></i>
+                    <span class="lang-text-su">Maca Salengkepna</span>
+                    <span class="lang-text-id" style="display:none;">Baca Selengkapnya</span>
+                  </button>
+                </div>
+              </article>
+                          <article class="warta-card card" data-category="Upacara Adat" style="margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-md); transition: var(--transition);">
+                <!-- Hidden Full Contents for Safe Modal Loading -->
+                <div class="warta-full-content-su" style="display: none;">SUMEDANG — Puseur dayeuh Sumedang deui ngagolak ku sumanget kabudayaan dina raraga Kirab Ageng Mahkota Binokasih Sanghyang Pake. Upacara adat taunan ieu lumangsung kalawan agung tur khidmat, dimimitian ku jamasan pusaka ku cai tujuh sumber karamat di tatar Pasundan.<br />
+<br />
+Mahkota Emas Binokasih anu mangrupikeun titipan agung ti jaman Pajajaran ka Prabu Geusan Ulun diarak ngurilingan kota sateuacan disimpen deui kalawan aman di Gedung Mahkota Museum Prabu Geusan Ulun.<br />
+<br />
+Ketua Yayasan Pemangku Adat Kaprabuan Sumedang nandeskeun yen kagiatan ieu sanes mung saukur ritual seremonial, nanging janten bukti nyata silih asah, silih asih, jeung silih asuh dina ngariksa jati diri urang Sunda.</div>
+                <div class="warta-full-content-id" style="display: none;">SUMEDANG — Pusat kota Sumedang kembali bergelora dengan semangat kebudayaan dalam rangka Kirab Agung Mahkota Binokasih Sanghyang Pake. Upacara adat tahunan ini berlangsung agung dan khidmat, diawali dengan jamasan pusaka menggunakan air dari tujuh sumber keramat di tanah Pasundan.<br />
+<br />
+Mahkota Emas Binokasih yang merupakan pusaka legendaris peninggalan Kerajaan Sunda Pajajaran diarak mengelilingi kota sebelum kembali disemayamkan di Gedung Mahkota Museum Prabu Geusan Ulun.<br />
+<br />
+Ketua Yayasan Pemangku Adat Kaprabuan Sumedang menegaskan bahwa kegiatan ini bukan sekadar seremonial, melainkan bukti nyata komitmen menjaga falsafah luhur dalam memelihara identitas kebudayaan Pasundan.</div>
+
+                <!-- Image Wrap -->
+                <div class="warta-img-wrap" style="position: relative; width: 100%; height: 200px; overflow: hidden; background: #071712; cursor: pointer;">
+                  <img src="assets/images/hero_palace.png" alt="Kirab Ageng Mahkota Binokasih &amp; Jamasan Pusaka Pasundan Taun 2026" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;" class="warta-img" onerror="this.src='assets/images/hero_palace.png';">
+                  
+                  <!-- Category Badge (Top Left) -->
+                  <span style="position: absolute; top: 12px; left: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                    <span class="lang-text-su">Upacara Adat</span>
+                    <span class="lang-text-id" style="display:none;">Upacara Adat</span>
+                  </span>
+
+                  <!-- Multi-Photo Gallery Badge (Top Right) -->
+                                      <span style="position: absolute; top: 12px; right: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                      <i class="fas fa-images"></i> 3 Foto
+                    </span>
+                  
+                  <!-- Video Indicator Badge (Bottom Left) -->
+                                      <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(229,62,62,0.9); color: #FFF; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 50px; backdrop-filter: blur(4px);">
+                      <i class="fas fa-play"></i> Video
+                    </span>
+                                  </div>
+
+                <!-- Content Body -->
+                <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
+                  <!-- Meta Info -->
+                  <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--text-muted); margin-bottom: 0.6rem;">
+                    <span><i class="fas fa-calendar-alt" style="color: var(--gold-light);"></i> 18 Oct 2026</span>
+                    <span><i class="fas fa-user-edit" style="color: var(--gold-light);"></i> Humas Kaprabuan</span>
+                  </div>
+
+                  <!-- Title -->
+                  <h3 class="warta-title" style="font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.35; margin-bottom: 0.6rem; color: #FFF; cursor: pointer;">
+                    <span class="lang-text-su">Kirab Ageng Mahkota Binokasih &amp; Jamasan Pusaka Pasundan Taun 2026</span>
+                    <span class="lang-text-id" style="display:none;">Kirab Agung Mahkota Binokasih &amp; Jamasan Pusaka Pasundan Tahun 2026</span>
+                  </h3>
+
+                  <!-- Excerpt -->
+                  <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem; flex: 1;">
+                    <span class="lang-text-su">Prosési agung ngarak Mahkota Emas Binokasih Sanghyang Pake lumangsung kalawan khidmat di Kompleks Karaton Sumedang Larang, disaksian ku rébuan masarakat Pasundan.</span>
+                    <span class="lang-text-id" style="display:none;">Prosesi agung kirab Mahkota Emas Binokasih Sanghyang Pake berlangsung khidmat di Kompleks Keraton Sumedang Larang, disaksikan oleh ribuan masyarakat Pasundan.</span>
+                  </p>
+
+                  <!-- Read Action Button -->
+                  <button type="button" class="btn btn-secondary btn-read-warta" 
+                    data-id="1"
+                    data-title-su="Kirab Ageng Mahkota Binokasih &amp; Jamasan Pusaka Pasundan Taun 2026"
+                    data-title-id="Kirab Agung Mahkota Binokasih &amp; Jamasan Pusaka Pasundan Tahun 2026"
+                    data-category-su="Upacara Adat"
+                    data-category-id="Upacara Adat"
+                    data-date="18 Oct 2026"
+                    data-author="Humas Kaprabuan"
+                    data-source="Humas Yayasan Pemangku Adat Kaprabuan Sumedang"
+                    data-image="assets/images/hero_palace.png"
+                    data-gallery="[&quot;assets\/images\/kujang.png&quot;,&quot;assets\/images\/hero_palace.png&quot;]"
+                    data-video="https://www.youtube.com/watch?v=o6O-rVp59fA"
+                    data-content-su="SUMEDANG — Puseur dayeuh Sumedang deui ngagolak ku sumanget kabudayaan dina raraga Kirab Ageng Mahkota Binokasih Sanghyang Pake. Upacara adat taunan ieu lumangsung kalawan agung tur khidmat, dimimitian ku jamasan pusaka ku cai tujuh sumber karamat di tatar Pasundan.
+
+Mahkota Emas Binokasih anu mangrupikeun titipan agung ti jaman Pajajaran ka Prabu Geusan Ulun diarak ngurilingan kota sateuacan disimpen deui kalawan aman di Gedung Mahkota Museum Prabu Geusan Ulun.
+
+Ketua Yayasan Pemangku Adat Kaprabuan Sumedang nandeskeun yen kagiatan ieu sanes mung saukur ritual seremonial, nanging janten bukti nyata silih asah, silih asih, jeung silih asuh dina ngariksa jati diri urang Sunda."
+                    data-content-id="SUMEDANG — Pusat kota Sumedang kembali bergelora dengan semangat kebudayaan dalam rangka Kirab Agung Mahkota Binokasih Sanghyang Pake. Upacara adat tahunan ini berlangsung agung dan khidmat, diawali dengan jamasan pusaka menggunakan air dari tujuh sumber keramat di tanah Pasundan.
+
+Mahkota Emas Binokasih yang merupakan pusaka legendaris peninggalan Kerajaan Sunda Pajajaran diarak mengelilingi kota sebelum kembali disemayamkan di Gedung Mahkota Museum Prabu Geusan Ulun.
+
+Ketua Yayasan Pemangku Adat Kaprabuan Sumedang menegaskan bahwa kegiatan ini bukan sekadar seremonial, melainkan bukti nyata komitmen menjaga falsafah luhur dalam memelihara identitas kebudayaan Pasundan."
+                    style="width: 100%; justify-content: center; font-size: 0.82rem; padding: 0.5rem 1rem;">
+                    <i class="fas fa-book-open"></i>
+                    <span class="lang-text-su">Maca Salengkepna</span>
+                    <span class="lang-text-id" style="display:none;">Baca Selengkapnya</span>
+                  </button>
+                </div>
+              </article>
+                          <article class="warta-card card" data-category="Seni &amp; Budaya" style="margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-md); transition: var(--transition);">
+                <!-- Hidden Full Contents for Safe Modal Loading -->
+                <div class="warta-full-content-su" style="display: none;">SUMEDANG — Pikeun mastikeun kabudayaan karuhun henteu leungit kaséréd jaman modérn, Yayasan Pemangku Adat Kaprabuan Sumedang resmi ngaluncurkeun Program Beasiswa Sanggar Seni Kasumedangan di Bale Karaton.<br />
+<br />
+Pelatihan ieu ngawengku pangaweruh dasar tabuh Gamelan Sari Oneng — gamelan bersejarah anu kantos ngaguncang dunya nalika maen di Exposition Universelle Paris taun 1889 — sarta dinamika gerak Tari Umbul anu pinuh sumanget.<br />
+<br />
+&quot;Simkuring miharep generasi z jeung milenial tiasa bangga kana warisan karaton nyalira sarta tiasa janten duta kabudayaan Sumedang di tingkat nasional komo internasional,&quot; saur Pangaping Adat.</div>
+                <div class="warta-full-content-id" style="display: none;">SUMEDANG — Guna memastikan kebudayaan leluhur terus lestari di era modern, Yayasan Pemangku Adat Kaprabuan Sumedang secara resmi meluncurkan Program Beasiswa Sanggar Seni Kasumedangan di Bale Keraton.<br />
+<br />
+Pelatihan ini mencakup dasar-dasar menabuh Gamelan Sari Oneng — instrumen pusaka yang pernah tampil di Exposition Universelle Paris tahun 1889 — serta teknik kelincahan gerak Tari Umbul yang sarat filosofi keberanian.<br />
+<br />
+&quot;Kami berharap generasi muda dapat bangga terhadap akar budayanya dan menjadi duta kebudayaan Pasundan yang berwawasan luas,&quot; ujar Pembina Yayasan.</div>
+
+                <!-- Image Wrap -->
+                <div class="warta-img-wrap" style="position: relative; width: 100%; height: 200px; overflow: hidden; background: #071712; cursor: pointer;">
+                  <img src="assets/images/kujang.png" alt="Panglawungan Nonoman: Pelatihan Tabuh Gamelan Sari Oneng &amp; Tari Umbul Gratis" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;" class="warta-img" onerror="this.src='assets/images/hero_palace.png';">
+                  
+                  <!-- Category Badge (Top Left) -->
+                  <span style="position: absolute; top: 12px; left: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                    <span class="lang-text-su">Seni &amp; Budaya</span>
+                    <span class="lang-text-id" style="display:none;">Seni &amp; Budaya</span>
+                  </span>
+
+                  <!-- Multi-Photo Gallery Badge (Top Right) -->
+                                      <span style="position: absolute; top: 12px; right: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                      <i class="fas fa-images"></i> 2 Foto
+                    </span>
+                  
+                  <!-- Video Indicator Badge (Bottom Left) -->
+                                      <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(229,62,62,0.9); color: #FFF; font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 50px; backdrop-filter: blur(4px);">
+                      <i class="fas fa-play"></i> Video
+                    </span>
+                                  </div>
+
+                <!-- Content Body -->
+                <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
+                  <!-- Meta Info -->
+                  <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--text-muted); margin-bottom: 0.6rem;">
+                    <span><i class="fas fa-calendar-alt" style="color: var(--gold-light);"></i> 25 Oct 2026</span>
+                    <span><i class="fas fa-user-edit" style="color: var(--gold-light);"></i> Kuncen &amp; Pelatih Sanggar</span>
+                  </div>
+
+                  <!-- Title -->
+                  <h3 class="warta-title" style="font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.35; margin-bottom: 0.6rem; color: #FFF; cursor: pointer;">
+                    <span class="lang-text-su">Panglawungan Nonoman: Pelatihan Tabuh Gamelan Sari Oneng &amp; Tari Umbul Gratis</span>
+                    <span class="lang-text-id" style="display:none;">Ruang Muda: Pelatihan Tabuh Gamelan Sari Oneng &amp; Tari Umbul Gratis</span>
+                  </h3>
+
+                  <!-- Excerpt -->
+                  <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem; flex: 1;">
+                    <span class="lang-text-su">Yayasan ngabuka kasempetan emas pikeun 60 generasi ngora Sumedang neuleuman seni karawitan Gamelan Sari Oneng abad ka-19 sarta Tari Umbul tanpa waragad.</span>
+                    <span class="lang-text-id" style="display:none;">Yayasan membuka kesempatan emas bagi 60 generasi muda Sumedang untuk mempelajari seni karawitan Gamelan Sari Oneng abad ke-19 dan Tari Umbul tanpa biaya.</span>
+                  </p>
+
+                  <!-- Read Action Button -->
+                  <button type="button" class="btn btn-secondary btn-read-warta" 
+                    data-id="2"
+                    data-title-su="Panglawungan Nonoman: Pelatihan Tabuh Gamelan Sari Oneng &amp; Tari Umbul Gratis"
+                    data-title-id="Ruang Muda: Pelatihan Tabuh Gamelan Sari Oneng &amp; Tari Umbul Gratis"
+                    data-category-su="Seni &amp; Budaya"
+                    data-category-id="Seni &amp; Budaya"
+                    data-date="25 Oct 2026"
+                    data-author="Kuncen &amp; Pelatih Sanggar"
+                    data-source="Disparbudpora Sumedang &amp; Sanggar Karaton"
+                    data-image="assets/images/kujang.png"
+                    data-gallery="[&quot;assets\/images\/hero_palace.png&quot;]"
+                    data-video="https://www.youtube.com/watch?v=1F_E31QeA4I"
+                    data-content-su="SUMEDANG — Pikeun mastikeun kabudayaan karuhun henteu leungit kaséréd jaman modérn, Yayasan Pemangku Adat Kaprabuan Sumedang resmi ngaluncurkeun Program Beasiswa Sanggar Seni Kasumedangan di Bale Karaton.
+
+Pelatihan ieu ngawengku pangaweruh dasar tabuh Gamelan Sari Oneng — gamelan bersejarah anu kantos ngaguncang dunya nalika maen di Exposition Universelle Paris taun 1889 — sarta dinamika gerak Tari Umbul anu pinuh sumanget.
+
+&quot;Simkuring miharep generasi z jeung milenial tiasa bangga kana warisan karaton nyalira sarta tiasa janten duta kabudayaan Sumedang di tingkat nasional komo internasional,&quot; saur Pangaping Adat."
+                    data-content-id="SUMEDANG — Guna memastikan kebudayaan leluhur terus lestari di era modern, Yayasan Pemangku Adat Kaprabuan Sumedang secara resmi meluncurkan Program Beasiswa Sanggar Seni Kasumedangan di Bale Keraton.
+
+Pelatihan ini mencakup dasar-dasar menabuh Gamelan Sari Oneng — instrumen pusaka yang pernah tampil di Exposition Universelle Paris tahun 1889 — serta teknik kelincahan gerak Tari Umbul yang sarat filosofi keberanian.
+
+&quot;Kami berharap generasi muda dapat bangga terhadap akar budayanya dan menjadi duta kebudayaan Pasundan yang berwawasan luas,&quot; ujar Pembina Yayasan."
+                    style="width: 100%; justify-content: center; font-size: 0.82rem; padding: 0.5rem 1rem;">
+                    <i class="fas fa-book-open"></i>
+                    <span class="lang-text-su">Maca Salengkepna</span>
+                    <span class="lang-text-id" style="display:none;">Baca Selengkapnya</span>
+                  </button>
+                </div>
+              </article>
+                          <article class="warta-card card" data-category="Cagar Budaya" style="margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-md); transition: var(--transition);">
+                <!-- Hidden Full Contents for Safe Modal Loading -->
+                <div class="warta-full-content-su" style="display: none;">SUMEDANG — Museum Prabu Geusan Ulun ngalengkah maju dina widang panyalindungan cagar budaya tinulis ku cara ngaréngsékeun proyék digitalisasi 45 naskah lontar kuno pituin abad ka-16 dugi ka ka-18 Masehi.<br />
+<br />
+Naskah-naskah ieu nyimpen catetan ngeunaan palasipah Insun Medal Insun Madangan, ubar tradisional Priangan, astronomi Sunda, sarta silsilah rundayan karajaan.<br />
+<br />
+Kusabab media lontar alami gampang ruksak ku hawa jeung umur, téknologi scanning digital multi-spéktral ieu ngamungkinkeun naskah aslina tetep kajaga kalawan aman bari eusi élmuna tiasa ditalungtik sacara online.</div>
+                <div class="warta-full-content-id" style="display: none;">SUMEDANG — Museum Prabu Geusan Ulun mengambil langkah maju dalam pelestarian cagar budaya naskah kuno dengan merampungkan proyek digitalisasi 45 manuskrip lontar abad ke-16 hingga ke-18 Masehi.<br />
+<br />
+Naskah-naskah ini memuat ajaran luhur Insun Medal Insun Madangan, pengobatan herbal tradisional, tata ruang agraris Sunda, dan silsilah para leluhur.<br />
+<br />
+Dengan teknologi pemindaian digital resolusi tinggi, fisik daun lontar dapat tersimpan aman dari paparan udara langsung sementara substansi ilmunya dapat diakses oleh peneliti di seluruh dunia.</div>
+
+                <!-- Image Wrap -->
+                <div class="warta-img-wrap" style="position: relative; width: 100%; height: 200px; overflow: hidden; background: #071712; cursor: pointer;">
+                  <img src="assets/images/kujang.png" alt="Digitalisasi 45 Naskah Lontar Kuno Abad ka-16 di Museum Prabu Geusan Ulun" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;" class="warta-img" onerror="this.src='assets/images/hero_palace.png';">
+                  
+                  <!-- Category Badge (Top Left) -->
+                  <span style="position: absolute; top: 12px; left: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                    <span class="lang-text-su">Cagar Budaya</span>
+                    <span class="lang-text-id" style="display:none;">Cagar Budaya</span>
+                  </span>
+
+                  <!-- Multi-Photo Gallery Badge (Top Right) -->
+                  
+                  <!-- Video Indicator Badge (Bottom Left) -->
+                                  </div>
+
+                <!-- Content Body -->
+                <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
+                  <!-- Meta Info -->
+                  <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--text-muted); margin-bottom: 0.6rem;">
+                    <span><i class="fas fa-calendar-alt" style="color: var(--gold-light);"></i> 02 Nov 2026</span>
+                    <span><i class="fas fa-user-edit" style="color: var(--gold-light);"></i> Tim Arsiparis Budaya</span>
+                  </div>
+
+                  <!-- Title -->
+                  <h3 class="warta-title" style="font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.35; margin-bottom: 0.6rem; color: #FFF; cursor: pointer;">
+                    <span class="lang-text-su">Digitalisasi 45 Naskah Lontar Kuno Abad ka-16 di Museum Prabu Geusan Ulun</span>
+                    <span class="lang-text-id" style="display:none;">Digitalisasi 45 Naskah Lontar Kuno Abad ke-16 di Museum Prabu Geusan Ulun</span>
+                  </h3>
+
+                  <!-- Excerpt -->
+                  <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem; flex: 1;">
+                    <span class="lang-text-su">Gawé bareng jeung para ahli filologi, koléksi naskah lontar Sunda buhun ayeuna parantos di-scan résolusi luhur supados tiasa diajar ku umum.</span>
+                    <span class="lang-text-id" style="display:none;">Bekerja sama dengan para ahli filologi, koleksi naskah lontar Sunda kuno kini berhasil dipindai resolusi tinggi agar dapat dipelajari masyarakat luas.</span>
+                  </p>
+
+                  <!-- Read Action Button -->
+                  <button type="button" class="btn btn-secondary btn-read-warta" 
+                    data-id="3"
+                    data-title-su="Digitalisasi 45 Naskah Lontar Kuno Abad ka-16 di Museum Prabu Geusan Ulun"
+                    data-title-id="Digitalisasi 45 Naskah Lontar Kuno Abad ke-16 di Museum Prabu Geusan Ulun"
+                    data-category-su="Cagar Budaya"
+                    data-category-id="Cagar Budaya"
+                    data-date="02 Nov 2026"
+                    data-author="Tim Arsiparis Budaya"
+                    data-source="Kerjasama Filologi &amp; Museum Prabu Geusan Ulun"
+                    data-image="assets/images/kujang.png"
+                    data-gallery="[]"
+                    data-video=""
+                    data-content-su="SUMEDANG — Museum Prabu Geusan Ulun ngalengkah maju dina widang panyalindungan cagar budaya tinulis ku cara ngaréngsékeun proyék digitalisasi 45 naskah lontar kuno pituin abad ka-16 dugi ka ka-18 Masehi.
+
+Naskah-naskah ieu nyimpen catetan ngeunaan palasipah Insun Medal Insun Madangan, ubar tradisional Priangan, astronomi Sunda, sarta silsilah rundayan karajaan.
+
+Kusabab media lontar alami gampang ruksak ku hawa jeung umur, téknologi scanning digital multi-spéktral ieu ngamungkinkeun naskah aslina tetep kajaga kalawan aman bari eusi élmuna tiasa ditalungtik sacara online."
+                    data-content-id="SUMEDANG — Museum Prabu Geusan Ulun mengambil langkah maju dalam pelestarian cagar budaya naskah kuno dengan merampungkan proyek digitalisasi 45 manuskrip lontar abad ke-16 hingga ke-18 Masehi.
+
+Naskah-naskah ini memuat ajaran luhur Insun Medal Insun Madangan, pengobatan herbal tradisional, tata ruang agraris Sunda, dan silsilah para leluhur.
+
+Dengan teknologi pemindaian digital resolusi tinggi, fisik daun lontar dapat tersimpan aman dari paparan udara langsung sementara substansi ilmunya dapat diakses oleh peneliti di seluruh dunia."
+                    style="width: 100%; justify-content: center; font-size: 0.82rem; padding: 0.5rem 1rem;">
+                    <i class="fas fa-book-open"></i>
+                    <span class="lang-text-su">Maca Salengkepna</span>
+                    <span class="lang-text-id" style="display:none;">Baca Selengkapnya</span>
+                  </button>
+                </div>
+              </article>
+                          <article class="warta-card card" data-category="Wirausaha Adat" style="margin: 0; padding: 0; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-md); transition: var(--transition);">
+                <!-- Hidden Full Contents for Safe Modal Loading -->
+                <div class="warta-full-content-su" style="display: none;">SUMEDANG — Program pamekaran wirausaha adat anu digulirkeun ku yayasan mimiti ngahasilkeun buah anu manis. Karajinan cinderamata Kujang Ciung Emas tina kuningan jeung kayu jati sarta Batik Tulis motif Lingga &amp; Binokasih nampi pesenan ti sababaraha nagara mitra.<br />
+<br />
+Pangrajin lokal anu sateuacanna ngan saukur ngajual di lingkup wewengkon, ayeuna parantos dibina ngeunaan standar kualitas ékspor sarta bungkusan modern tanpa ngirangan nilai filosofis kasundaan.<br />
+<br />
+&quot;Ieu janten bukti yen budaya jeung ékonomi kreatif tiasa leumpang babarengan pikeun ngamakmurkeun masarakat,&quot; saur Koordinator Wirausaha Adat.</div>
+                <div class="warta-full-content-id" style="display: none;">SUMEDANG — Program pemberdayaan kewirausahaan adat yang dibina oleh yayasan membuahkan hasil membanggakan. Kerajinan cenderamata Kujang Ciung berbahan logam kuningan dan kayu jati serta Batik Tulis corak Binokasih berhasil meraih pesanan ekspor dari pasar mancanegara.<br />
+<br />
+Perajin lokal kini dibekali pelatihan kurasi standar kualitas dan pengemasan premium tanpa mengikis nilai-nilai sakral tradisi Sunda.<br />
+<br />
+&quot;Kebudayaan dan ekonomi kreatif adalah dua pilar yang dapat saling menguatkan untuk kesejahteraan warga,&quot; tutur Koordinator Bidang Wirausaha Adat.</div>
+
+                <!-- Image Wrap -->
+                <div class="warta-img-wrap" style="position: relative; width: 100%; height: 200px; overflow: hidden; background: #071712; cursor: pointer;">
+                  <img src="assets/images/hero_palace.png" alt="Kerajinan Miniatur Kujang &amp; Batik Kasumedangan Tembus Pasar Ékspor" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease;" class="warta-img" onerror="this.src='assets/images/hero_palace.png';">
+                  
+                  <!-- Category Badge (Top Left) -->
+                  <span style="position: absolute; top: 12px; left: 12px; background: rgba(7,23,18,0.85); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 50px; border: 1px solid var(--border-gold); backdrop-filter: blur(4px);">
+                    <span class="lang-text-su">Wirausaha Adat</span>
+                    <span class="lang-text-id" style="display:none;">Wirausaha Adat</span>
+                  </span>
+
+                  <!-- Multi-Photo Gallery Badge (Top Right) -->
+                  
+                  <!-- Video Indicator Badge (Bottom Left) -->
+                                  </div>
+
+                <!-- Content Body -->
+                <div style="padding: 1.25rem; display: flex; flex-direction: column; flex: 1;">
+                  <!-- Meta Info -->
+                  <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--text-muted); margin-bottom: 0.6rem;">
+                    <span><i class="fas fa-calendar-alt" style="color: var(--gold-light);"></i> 09 Nov 2026</span>
+                    <span><i class="fas fa-user-edit" style="color: var(--gold-light);"></i> Divisi Wirausaha Adat</span>
+                  </div>
+
+                  <!-- Title -->
+                  <h3 class="warta-title" style="font-family: var(--font-heading); font-size: 1.15rem; line-height: 1.35; margin-bottom: 0.6rem; color: #FFF; cursor: pointer;">
+                    <span class="lang-text-su">Kerajinan Miniatur Kujang &amp; Batik Kasumedangan Tembus Pasar Ékspor</span>
+                    <span class="lang-text-id" style="display:none;">Kerajinan Miniatur Kujang &amp; Batik Kasumedangan Tembus Pasar Ekspor</span>
+                  </h3>
+
+                  <!-- Excerpt -->
+                  <p style="font-size: 0.86rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1.25rem; flex: 1;">
+                    <span class="lang-text-su">Karya para pengrajin binaan Yayasan Pemangku Adat Kaprabuan Sumedang suksés narik perhatian dina ajang paméran kriya internasional di Jakarta.</span>
+                    <span class="lang-text-id" style="display:none;">Karya para perajin binaan Yayasan Pemangku Adat Kaprabuan Sumedang sukses menarik perhatian pada pameran kriya internasional di Jakarta.</span>
+                  </p>
+
+                  <!-- Read Action Button -->
+                  <button type="button" class="btn btn-secondary btn-read-warta" 
+                    data-id="4"
+                    data-title-su="Kerajinan Miniatur Kujang &amp; Batik Kasumedangan Tembus Pasar Ékspor"
+                    data-title-id="Kerajinan Miniatur Kujang &amp; Batik Kasumedangan Tembus Pasar Ekspor"
+                    data-category-su="Wirausaha Adat"
+                    data-category-id="Wirausaha Adat"
+                    data-date="09 Nov 2026"
+                    data-author="Divisi Wirausaha Adat"
+                    data-source="Unit Wirausaha Yayasan Kaprabuan"
+                    data-image="assets/images/hero_palace.png"
+                    data-gallery="[]"
+                    data-video=""
+                    data-content-su="SUMEDANG — Program pamekaran wirausaha adat anu digulirkeun ku yayasan mimiti ngahasilkeun buah anu manis. Karajinan cinderamata Kujang Ciung Emas tina kuningan jeung kayu jati sarta Batik Tulis motif Lingga &amp; Binokasih nampi pesenan ti sababaraha nagara mitra.
+
+Pangrajin lokal anu sateuacanna ngan saukur ngajual di lingkup wewengkon, ayeuna parantos dibina ngeunaan standar kualitas ékspor sarta bungkusan modern tanpa ngirangan nilai filosofis kasundaan.
+
+&quot;Ieu janten bukti yen budaya jeung ékonomi kreatif tiasa leumpang babarengan pikeun ngamakmurkeun masarakat,&quot; saur Koordinator Wirausaha Adat."
+                    data-content-id="SUMEDANG — Program pemberdayaan kewirausahaan adat yang dibina oleh yayasan membuahkan hasil membanggakan. Kerajinan cenderamata Kujang Ciung berbahan logam kuningan dan kayu jati serta Batik Tulis corak Binokasih berhasil meraih pesanan ekspor dari pasar mancanegara.
+
+Perajin lokal kini dibekali pelatihan kurasi standar kualitas dan pengemasan premium tanpa mengikis nilai-nilai sakral tradisi Sunda.
+
+&quot;Kebudayaan dan ekonomi kreatif adalah dua pilar yang dapat saling menguatkan untuk kesejahteraan warga,&quot; tutur Koordinator Bidang Wirausaha Adat."
+                    style="width: 100%; justify-content: center; font-size: 0.82rem; padding: 0.5rem 1rem;">
+                    <i class="fas fa-book-open"></i>
+                    <span class="lang-text-su">Maca Salengkepna</span>
+                    <span class="lang-text-id" style="display:none;">Baca Selengkapnya</span>
+                  </button>
+                </div>
+              </article>
+                              </div>
+      </div>
+      <!-- ==========================================================================
+           CALL TO ACTION: PARTISIPASI WARGI (KINTUN KONTEN & LACAK STATUS)
+           ========================================================================== -->
+      <div class="kontribusi-banner-box" style="margin-top: 4rem; padding: 2.5rem 2rem; background: linear-gradient(135deg, rgba(21, 53, 42, 0.95), rgba(7, 23, 18, 0.98)); border: 1.5px solid var(--border-gold); border-radius: var(--radius-lg); position: relative; overflow: hidden; box-shadow: 0 12px 35px rgba(0,0,0,0.5);">
+        <div style="position: absolute; right: -20px; bottom: -20px; opacity: 0.08; font-size: 15rem; color: var(--gold-light); pointer-events: none; line-height: 1;">
+          <i class="fas fa-feather-alt"></i>
+        </div>
+        <div style="position: relative; z-index: 2; max-width: 850px; margin: 0 auto; text-align: center;">
+          <div class="section-tag" style="display: inline-block; margin-bottom: 0.75rem;">
+            <i class="fas fa-hands-helping"></i> <span class="lang-text-su">PARTISIPASI WARGI PASUNDAN</span><span class="lang-text-id" style="display:none;">PARTISIPASI WARGA PASUNDAN</span>
+          </div>
+          <h3 style="font-family: var(--font-heading); color: var(--gold-light); font-size: 1.7rem; margin-bottom: 0.85rem; line-height: 1.3;">
+            <span class="lang-text-su">Gaduh Warta, Pusaka Leluhur, atanapi Karya Budaya?</span>
+            <span class="lang-text-id" style="display:none;">Punya Informasi Warta, Koleksi Pusaka, atau Karya Seni Budaya?</span>
+          </h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 2rem;">
+            <span class="lang-text-su">Kaprabuan Sumedang Larang muka kasempetan kanggo sakumna wargi ngintunkeun kontén kabudayaan, catetan sajarah, poto artefak kulawarga, video pagelaran kasenian, atanapi produk UMKM adat. Sadaya kontén bakal dipaluruh & diverifikasi sacara taliti ku Kurator Adat sateuacan ditayangkeun.</span>
+            <span class="lang-text-id" style="display:none;">Kaprabuan Sumedang Larang membuka ruang bagi seluruh masyarakat untuk berkontribusi mengirimkan warta sejarah, foto koleksi pusaka leluhur, video seni tradisi, hingga produk kewirausahaan adat Pasundan. Setiap kiriman akan dikurasi dan diverifikasi kelayakannya oleh Tim Kurator Keraton sebelum dipublikasikan secara resmi.</span>
+          </p>
+
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <button type="button" class="btn btn-gold btn-cta-submit" id="btn-cta-submit-banner" style="padding: 0.85rem 2rem; font-size: 0.95rem; border-radius: 50px; cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 700; box-shadow: 0 4px 15px rgba(212,175,55,0.35);">
+              <i class="fas fa-feather-alt"></i> 
+              <span class="lang-text-su">Kintun Kontén Ayeuna</span>
+              <span class="lang-text-id" style="display:none;">Kirim Konten Sekarang</span>
+            </button>
+            <button type="button" class="btn btn-secondary btn-cta-track" id="btn-cta-track-banner" style="padding: 0.85rem 1.8rem; font-size: 0.95rem; border-radius: 50px; cursor: pointer; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 600; border: 1px solid var(--border-gold); background: rgba(255,255,255,0.06); color: var(--gold-light);">
+              <i class="fas fa-search"></i> 
+              <span class="lang-text-su">Lacak Status Kiriman</span>
+              <span class="lang-text-id" style="display:none;">Lacak Status Kiriman</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. YOUTUBE VIDEO SHOWCASE SECTION (DYNAMIC CMS PLAYLIST)
+       ========================================================================== -->
+  <section id="video-dokumenter" class="video-section">
+    <div class="container">
+      <div style="text-align: center;">
+        <div class="section-tag" data-i18n="sec_video_tag">DOCUMENTARY & PERFORMING ARTS</div>
+        <h2 class="section-title text-gradient" data-i18n="sec_video_title">Sinema & Pagelaran Seni Sumedang Larang</h2>
+        <p class="section-desc" style="margin: 0 auto 3rem;" data-i18n="sec_video_desc">Dokumenter sajarah, pagelaran Tari Umbul, Wayang Golek, jeung Gamelan Sari Oneng.</p>
+      </div>
+
+      <div class="video-container">
+        <!-- Main Embed Player -->
+        <div>
+          <div class="video-player-wrap">
+            <iframe id="main-youtube-player" src="https://www.youtube.com/embed/es-2qv9Cnno?enablejsapi=1&rel=0" title="Kaprabuan Sumedang Larang YouTube Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+          <h3 id="active-video-title" style="margin-top: 1rem; font-family: var(--font-heading); color: var(--gold-light);">
+            <span class="lang-text-su">Mayit</span>
+            <span class="lang-text-id" style="display:none;">Mayit</span>
+          </h3>
+        </div>
+
+        <!-- Interactive Playlist Switcher -->
+        <div class="playlist-wrap">
+                      <div class="playlist-item active" data-video-id="es-2qv9Cnno">
+              <div class="playlist-thumb">
+                <img src="https://img.youtube.com/vi/es-2qv9Cnno/hqdefault.jpg" alt="Thumb" onerror="this.src='assets/images/hero_palace.png'">
+                <div class="playlist-play-icon"><i class="fas fa-play"></i></div>
+              </div>
+              <div class="playlist-info">
+                <h5>
+                  <span class="lang-text-su">Mayit</span>
+                  <span class="lang-text-id" style="display:none;">Mayit</span>
+                </h5>
+                <span><i class="far fa-clock"></i> Liputan Warga • Dongeng Sunda</span>
+                <span style="display: block; font-size: 0.78rem; color: #68D391; margin-top: 0.2rem;">
+                  <i class="fab fa-youtube"></i> Sumber: Kontribusi: Cecep G Ruhimat                </span>
+              </div>
+            </div>
+                      <div class="playlist-item " data-video-id="T1ixgvRvMto">
+              <div class="playlist-thumb">
+                <img src="https://img.youtube.com/vi/T1ixgvRvMto/hqdefault.jpg" alt="Thumb" onerror="this.src='assets/images/hero_palace.png'">
+                <div class="playlist-play-icon"><i class="fas fa-play"></i></div>
+              </div>
+              <div class="playlist-info">
+                <h5>
+                  <span class="lang-text-su">Sejarah Panjang Kerajaan Sumedang Larang | Sejarah Nusantara</span>
+                  <span class="lang-text-id" style="display:none;">Sejarah Panjang Kerajaan Sumedang Larang | Sejarah Nusantara</span>
+                </h5>
+                <span><i class="far fa-clock"></i> 14:15 • Sejarah Sumedang</span>
+                <span style="display: block; font-size: 0.78rem; color: #68D391; margin-top: 0.2rem;">
+                  <i class="fab fa-youtube"></i> Sumber: www.youtube.com/@PurwaCerita                </span>
+              </div>
+            </div>
+                      <div class="playlist-item " data-video-id="OX8KlNXU39I">
+              <div class="playlist-thumb">
+                <img src="https://img.youtube.com/vi/OX8KlNXU39I/hqdefault.jpg" alt="Thumb" onerror="this.src='assets/images/hero_palace.png'">
+                <div class="playlist-play-icon"><i class="fas fa-play"></i></div>
+              </div>
+              <div class="playlist-info">
+                <h5>
+                  <span class="lang-text-su">Asal Usul Nama Sumedang: Kisah Kerajaan, Budaya &amp; Rahasia Perkembangannya Hingga Sekarang</span>
+                  <span class="lang-text-id" style="display:none;">Asal Usul Nama Sumedang: Kisah Kerajaan, Budaya &amp; Rahasia Perkembangannya Hingga Sekarang</span>
+                </h5>
+                <span><i class="far fa-clock"></i> 14:25 • Sejarah Sumedang</span>
+                <span style="display: block; font-size: 0.78rem; color: #68D391; margin-top: 0.2rem;">
+                  <i class="fab fa-youtube"></i> Sumber: www.youtube.com/@JejakPenemuan                </span>
+              </div>
+            </div>
+                  </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. KEWIRAUSAHAAN & PRODUK KAPRABUAN SECTION (DYNAMIC CMS DATA)
+       ========================================================================== -->
+  <section id="wirausaha" class="container">
+    <div style="text-align: center;">
+      <div class="section-tag" data-i18n="sec_wirausaha_tag">EKONOMI KREATIF & UMKM PASUNDAN</div>
+      <h2 class="section-title text-gradient" data-i18n="sec_wirausaha_title">Kewirausahaan & Produk Kaprabuan</h2>
+      <p class="section-desc" style="margin: 0 auto 3rem;" data-i18n="sec_wirausaha_desc">Usaha ngabangun kemandirian ekonomi yayasan sarta ngadorong UMKM pengrajin seni budaya Sumedang Larang.</p>
+    </div>
+
+    <div class="wirausaha-grid">
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="assets/images/hero_palace.png" alt="Teh Herbal Rempah Sumedang">
+            <span class="wirausaha-price">Rp 45.000</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Herbal Rempah Sumedang</span>
+                <span class="lang-text-id" style="display:none;">Teh Herbal Rempah Sumedang</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Racikan teh hijau pilihan jeung rempah alami pegunungan Sumedang kasedaan Kaprabuan.</span>
+                <span class="lang-text-id" style="display:none;">Racikan teh hijau pilihan dan rempah alami pegunungan Sumedang sajian khas Kaprabuan.</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="assets/images/kujang.png" alt="Batik Kasumedangan Tulis Emas">
+            <span class="wirausaha-price">Rp 850.000</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Batik Kasumedangan Tulis Emas</span>
+                <span class="lang-text-id" style="display:none;">Batik Kasumedangan Tulis Emas</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Kain batik tulis karya pengrajin binaan yayasan mawa corak khas Mahkota Binokasih jeung Lingga.</span>
+                <span class="lang-text-id" style="display:none;">Kain batik tulis karya pengrajin binaan yayasan dengan motif khas Mahkota Binokasih dan Lingga.</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="assets/images/kujang.png" alt="Miniatur Kujang &amp; Mahkota Kencana">
+            <span class="wirausaha-price">Rp 275.000</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Miniatur Kujang &amp; Mahkota Kencana</span>
+                <span class="lang-text-id" style="display:none;">Miniatur Kujang &amp; Mahkota Kencana</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Kerajinan cinderamata Kujang ti logam ukir kayu jati pikeun hiasan jeung kenang-kenangan.</span>
+                <span class="lang-text-id" style="display:none;">Kerajinan cenderamata Kujang dari logam ukir kayu jati untuk hiasan dan kenang-kenangan.</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="assets/images/hero_palace.png" alt="Workshop Privat Tari Umbul &amp; Angklung">
+            <span class="wirausaha-price">Rp 350.000 / Sesi</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Workshop Privat Tari Umbul &amp; Angklung</span>
+                <span class="lang-text-id" style="display:none;">Workshop Privat Tari Umbul &amp; Angklung</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Kelas pelatihan maen Gamelan, Angklung, sarta Tari Umbul langsung ti maestro pemuka adat.</span>
+                <span class="lang-text-id" style="display:none;">Kelas pelatihan bermain Gamelan, Angklung, dan Tari Umbul langsung dari maestro pemuka adat.</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="uploads/kontribusi/contrib_1795522701_4012.jpg" alt="Tempe Kaprabuan Niaga">
+            <span class="wirausaha-price">Hubungi Pemilik</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Tempe Kaprabuan Niaga</span>
+                <span class="lang-text-id" style="display:none;">Tempe Kaprabuan Niaga</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Lagi cari tempe yang padat, bersih, dan gurihnya pas untuk lauk keluarga hari ini?  Yuk, cobain Tempe Kaprabuan Niaga!
+
+Dibuat langsung oleh tangan-tangan terampil UMKM warga Kelurahan Situ menggunakan kedelai pilihan yang higienis. Digoreng tepung mantap, dibacem meresap, dioseng pun sedap! 
+
+Dukung terus usaha tetangga sendiri. Yuk, pesan sekarang sebelum kehabisan!
+
+Harga Rp. 5000,- /papan
+
+Kontak Perajin/Penjual: Achmad (081320397945)</span>
+                <span class="lang-text-id" style="display:none;">Lagi cari tempe yang padat, bersih, dan gurihnya pas untuk lauk keluarga hari ini?  Yuk, cobain Tempe Kaprabuan Niaga!
+
+Dibuat langsung oleh tangan-tangan terampil UMKM warga Kelurahan Situ menggunakan kedelai pilihan yang higienis. Digoreng tepung mantap, dibacem meresap, dioseng pun sedap! 
+
+Dukung terus usaha tetangga sendiri. Yuk, pesan sekarang sebelum kehabisan!
+
+Harga Rp. 5000,- /papan
+
+Kontak Perajin/Penjual: Achmad (081320397945)</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="uploads/kontribusi/contrib_1795613190_4312.jpg" alt="Tahu Kuning &amp; Tahu Putih Kaprabuan Niaga">
+            <span class="wirausaha-price">Hubungi Pemilik</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Tahu Kuning &amp; Tahu Putih Kaprabuan Niaga</span>
+                <span class="lang-text-id" style="display:none;">Tahu Kuning &amp; Tahu Putih Kaprabuan Niaga</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Tahu Sumedang asli buatan warga Hegarmanah, Kelurahan Situ! 🧡🤍
+
+Tersedia Tahu Kuning dan Tahu Putih Kaprabuan Niaga yang gurih, lembut, dan cocok untuk lauk makan maupun camilan hangat di rumah. Harganya ramah di kantong, cuma Rp500/biji! 
+
+Yuk, dukung terus UMKM lokal kita dengan laris-manis borong tahunya hari ini. Langsung pesan sebelum kehabisan!
+
+Kontak Perajin/Penjual: Achmad Tri S. (081320397945)</span>
+                <span class="lang-text-id" style="display:none;">Tahu Sumedang asli buatan warga Hegarmanah, Kelurahan Situ! 🧡🤍
+
+Tersedia Tahu Kuning dan Tahu Putih Kaprabuan Niaga yang gurih, lembut, dan cocok untuk lauk makan maupun camilan hangat di rumah. Harganya ramah di kantong, cuma Rp500/biji! 
+
+Yuk, dukung terus UMKM lokal kita dengan laris-manis borong tahunya hari ini. Langsung pesan sebelum kehabisan!
+
+Kontak Perajin/Penjual: Achmad Tri S. (081320397945)</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="uploads/kontribusi/contrib_1795940703_5421.jpg" alt="Tahu Putih Kaprabuan Niaga">
+            <span class="wirausaha-price">Hubungi Pemilik</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Tahu Putih Kaprabuan Niaga</span>
+                <span class="lang-text-id" style="display:none;">Tahu Putih Kaprabuan Niaga</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Lagi bingung mau masak lauk apa hari ini? Yuk, cobain Tahu Putih Kaprabuan Niaga! Produk asli UMKM warga Hegarmanah RW 19, Kelurahan Situ.
+Dijamin segar setiap hari, teksturnya lembut, tidak asam, dan cocok diolah jadi apa saja mulai dari tahu goreng garing, tahu bacem, campuran sayur sop, sampai pepes tahu!
+
+ Harga super hemat: Rp500/biji aja!
+
+Yuk, dukung produk tetangga dan UMKM lokal kita! Pesan sekarang sebelum kehabisan
+
+Kontak Perajin/Penjual: Achmad (081320397945)</span>
+                <span class="lang-text-id" style="display:none;">Lagi bingung mau masak lauk apa hari ini? Yuk, cobain Tahu Putih Kaprabuan Niaga! Produk asli UMKM warga Hegarmanah RW 19, Kelurahan Situ.
+Dijamin segar setiap hari, teksturnya lembut, tidak asam, dan cocok diolah jadi apa saja mulai dari tahu goreng garing, tahu bacem, campuran sayur sop, sampai pepes tahu!
+
+ Harga super hemat: Rp500/biji aja!
+
+Yuk, dukung produk tetangga dan UMKM lokal kita! Pesan sekarang sebelum kehabisan
+
+Kontak Perajin/Penjual: Achmad (081320397945)</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+              <div class="wirausaha-card">
+          <div class="wirausaha-img">
+            <img src="uploads/kontribusi/contrib_1795948386_1421.jpg" alt="Ayam Potong, Ayam Filet, Ayam Giling Kaprabuan Niaga">
+            <span class="wirausaha-price">Hubungi Pemilik</span>
+          </div>
+          <div class="wirausaha-body">
+            <div>
+              <h3 class="wirausaha-title">
+                <span class="lang-text-su">Ayam Potong, Ayam Filet, Ayam Giling Kaprabuan Niaga</span>
+                <span class="lang-text-id" style="display:none;">Ayam Potong, Ayam Filet, Ayam Giling Kaprabuan Niaga</span>
+              </h3>
+              <p class="wirausaha-desc">
+                <span class="lang-text-su">Butuh stok daging ayam segar hari ini? 🐔✨
+
+Kaprabuan Niaga siap memenuhi kebutuhan dapur rumah maupun usaha kuliner Anda!
+
+ Tersedia lengkap:
+✅ Ayam Potong Segar
+✅ Ayam Giling Halus
+✅ Ayam Fillet (Dada/Paha)
+
+Kualitas terjamin, higienis, dan siap antar. Yuk, pesan sekarang sebelum kehabisan!
+
+Kontak Perajin/Penjual: Achmad Tri S. (081320397945)</span>
+                <span class="lang-text-id" style="display:none;">Butuh stok daging ayam segar hari ini? 🐔✨
+
+Kaprabuan Niaga siap memenuhi kebutuhan dapur rumah maupun usaha kuliner Anda!
+
+ Tersedia lengkap:
+✅ Ayam Potong Segar
+✅ Ayam Giling Halus
+✅ Ayam Fillet (Dada/Paha)
+
+Kualitas terjamin, higienis, dan siap antar. Yuk, pesan sekarang sebelum kehabisan!
+
+Kontak Perajin/Penjual: Achmad Tri S. (081320397945)</span>
+              </p>
+            </div>
+            <button class="btn-secondary btn-order-product" style="width: 100%; justify-content: center;">
+              <i class="fas fa-shopping-bag"></i> <span data-i18n="btn_pesan_produk">Pesan Produk / Pelatihan</span>
+            </button>
+          </div>
+        </div>
+          </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. DONASI & DUKUNGAN SECTION (OFFICIAL BANK BRI TRANSFER & PROOF UPLOAD & UNIQUE ID TRACKING)
+       ========================================================================== -->
+  <section id="donasi" style="background: var(--bg-surface);">
+    <div class="container">
+      <div style="text-align: center;">
+        <div class="section-tag" data-i18n="sec_donasi_tag">DUKUNGAN PELESTARIAN & KEWIRAUSAHAAN</div>
+        <h2 class="section-title text-gradient" data-i18n="sec_donasi_title">Donasi pikeun Kamekaran Yayasan & Wirausaha Adat</h2>
+        <p class="section-desc" style="margin: 0 auto 2.5rem;" data-i18n="sec_donasi_desc">Pangdeudeul ti anjeun pohara hartina pikeun ngarawat naskah kuno, meresihan pusaka, ngadukung UMKM pengrajin, sarta ngabina generasi ngora seni budaya Sumedang Larang.</p>
+      </div>
+
+      <!-- OFFICIAL BANK BRI ACCOUNT CARD -->
+      <div class="rekening-card" style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 auto 2.5rem;">
+        <div class="rekening-badge" style="text-align: center; width: 100%;"><i class="fas fa-university" style="margin-right: 4px;"></i> REKENING RESMI TRANSFER DONASI</div>
+        <h3 class="rekening-bank-title" style="text-align: center; width: 100%;">Bank BRI</h3>
+        <div class="rekening-number-box" style="margin: 0.6rem auto; display: flex; justify-content: center; align-items: center; text-align: center;">
+          <div class="rekening-number" id="bri-acc-num" style="text-align: center; width: 100%;">135001000070560</div>
+        </div>
+        <div class="rekening-holder" style="text-align: center; width: 100%;">a.n. YAYASAN PEMANGKU ADAT KAPRABUAN SUMEDANG</div>
+        <div style="margin-top: 0.75rem; width: 100%; display: flex; justify-content: center; align-items: center; text-align: center;">
+          <button type="button" class="btn btn-secondary" onclick="navigator.clipboard.writeText('135001000070560'); alert('Nomor Rekening BRI 135001000070560 berhasil disalin!')" style="font-size: 0.75rem; padding: 0.35rem 1rem; border-radius: 50px;">
+            <i class="fas fa-copy"></i> Salin No. Rekening
+          </button>
+        </div>
+      </div>
+
+      <!-- Donation Form with File Upload for Transfer Proof -->
+      <div class="ticketing-card" style="max-width: 750px; margin: 0 auto 4rem; grid-template-columns: 1fr;">
+        <form id="donation-form" enctype="multipart/form-data">
+          <div class="form-group">
+            <label data-i18n="lbl_donatur_nama">Wasta / Nama Donatur</label>
+            <input type="text" id="donor-name" class="form-control" placeholder="Dermawan / Wasta Lengkap">
+          </div>
+
+          <div class="form-group">
+            <label>No. WhatsApp / Email (Pikeun Konfirmasi & Tracking)</label>
+            <input type="text" id="donor-contact" class="form-control" placeholder="08123456789 / nama@email.com">
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="lbl_nominal">Nominal Donasi Ditransfer (Rp)</label>
+            <input type="number" id="donation-amount" class="form-control" value="50000" min="10000" step="5000">
+          </div>
+
+          <div class="form-group">
+            <label style="color: var(--gold-light); font-weight: 700;"><i class="fas fa-file-upload"></i> Upload Bukti Transfer Bank BRI (JPG / PNG / PDF)</label>
+            <input type="file" id="proof-file" class="form-control" accept="image/jpeg,image/png,application/pdf">
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Format: Gambar struk transfer BRI / screenshot mobile banking (opsional).</span>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 1rem;">
+            <i class="fas fa-paper-plane"></i> <span data-i18n="btn_salurkan_donasi">Kirim Donasi & Dapatkan Kode Tracking Unik</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- CEK STATUS / TRACKING TRANSPARANSI DONASI SAYA -->
+      <div style="background: var(--bg-card); border: 2px solid var(--border-gold); border-radius: var(--radius-lg); padding: 2.5rem; max-width: 850px; margin: 0 auto 4rem;">
+        <div style="text-align: center; margin-bottom: 1.5rem;">
+          <div style="font-family: var(--font-royal); color: var(--gold-light); font-size: 0.85rem; letter-spacing: 2px;"><i class="fas fa-search"></i> CEK DANA DONASI ANDA</div>
+          <h3 style="font-family: var(--font-heading); font-size: 1.6rem; margin-top: 0.3rem;">Tracking Transparansi Penggunaan Uang Donasi Saya</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">Masukkan Kode Donasi Unik (contoh: <code>DON-849201</code>) pikeun ningali status verifikasi & alokasi proyek penggunaan dana anjeun.</p>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; max-width: 500px; margin: 0 auto 1.5rem;">
+          <input type="text" id="track-code-input" class="form-control" placeholder="Masukkan Kode (misal: DON-849201)" style="margin-bottom: 0;">
+          <button type="button" id="btn-track-donation" class="btn btn-gold" style="flex-shrink: 0;"><i class="fas fa-search"></i> Cek Tracking</button>
+        </div>
+
+        <div id="track-result-box" style="display: none; background: var(--bg-surface); border: 1px dashed var(--border-gold); border-radius: var(--radius-md); padding: 1.5rem; margin-top: 1.5rem;">
+          <!-- Tracking result injected via JavaScript -->
+        </div>
+      </div>
+
+      <!-- LIVE FINANCIAL TRANSPARENCY & ALLOCATION TRACKER (PENGGUNAAN DANA) -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 2.5rem;">
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <div style="font-family: var(--font-royal); color: var(--gold-light); font-size: 0.9rem; letter-spacing: 2px;">LAPORAN TRANSPARANSI KEUANGAN</div>
+          <h3 style="font-family: var(--font-heading); font-size: 1.8rem; margin-top: 0.3rem;">Penggunaan Dana Donasi & Pertanggungjawaban</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; max-width: 650px; margin: 0.5rem auto 0;">Saben rupiah donasi ti anjeun diawasi sacara transparan pikeun kamekaran yayasan, restorasi pusaka, jeung wirausaha adat.</p>
+        </div>
+
+        <!-- Contact Box for Detailed Financial Inquiry -->
+        <div style="background: linear-gradient(135deg, rgba(17,46,36,0.8), rgba(10,28,22,0.9)); border: 1px dashed var(--border-gold); border-radius: var(--radius-md); padding: 2.25rem; text-align: center; max-width: 750px; margin: 0 auto;">
+          <div style="font-size: 2.5rem; color: var(--gold-light); margin-bottom: 1rem;"><i class="fas fa-file-invoice-dollar"></i></div>
+          
+          <h4 style="font-family: var(--font-heading); font-size: 1.3rem; color: #FFF; margin-bottom: 0.75rem;">
+            <span class="lang-text-su">Informasi & Rincian Laporan Transparansi Keuangan</span>
+            <span class="lang-text-id" style="display:none;">Informasi & Detail Laporan Transparansi Keuangan</span>
+          </h4>
+
+          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.75rem;">
+            <span class="lang-text-su">Pikeun rincian sarta pertanggungjawaban donasi nu leuwih lengkep, pamiarsa sarta para donatur tiasa naroskeun sacara langsung ngaliwatan Email Resmi atanapi WhatsApp Yayasan Pemangku Adat Kaprabuan Sumedang. Pembukuan & audit rinci dikelola sacara internal dina Panel Administrator Back-End.</span>
+            <span class="lang-text-id" style="display:none;">Untuk rincian dan pertanggungjawaban donasi yang lebih lengkap, masyarakat serta para donatur dapat menanyakan secara langsung melalui Email Resmi atau WhatsApp Yayasan Pemangku Adat Kaprabuan Sumedang. Pembukuan & audit rinci dikelola secara internal pada Panel Administrator Back-End.</span>
+          </p>
+
+          <!-- Contact Buttons (WhatsApp & Email) -->
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <a href="https://wa.me/6281234567890?text=Halo%20Yayasan%20Kaprabuan%20Sumedang,%20saya%20ingin%20menanyakan%20rincian%20laporan%20transparansi%20keuangan%20donasi." 
+               target="_blank" rel="noopener" 
+               class="btn btn-gold" style="padding: 0.75rem 1.5rem; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.5rem; background: #25D366; color: #FFF; border-color: #25D366;">
+              <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i> 
+              <span class="lang-text-su">Tanya via WhatsApp (0812-3456-7890)</span>
+              <span class="lang-text-id" style="display:none;">Tanya via WhatsApp (0812-3456-7890)</span>
+            </a>
+
+            <a href="mailto:kaprabuansumedang@gmail.com?subject=Tanya%20Laporan%20Transparansi%20Keuangan%20Donasi" 
+               class="btn btn-gold" style="padding: 0.75rem 1.5rem; font-size: 0.9rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+              <i class="fas fa-envelope" style="font-size: 1.1rem;"></i> 
+              <span class="lang-text-su">Tanya via Email (kaprabuansumedang@gmail.com)</span>
+              <span class="lang-text-id" style="display:none;">Tanya via Email (kaprabuansumedang@gmail.com)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       8. VIRTUAL 360 TOUR & INTERACTIVE LOCATION MAP SECTION
+       ========================================================================== -->
+  <section id="virtual-tour" class="container">
+    <div style="text-align: center;">
+      <div class="section-tag" data-i18n="sec_virtual_tag">PETA LOKASI & TUR VIRTUAL 360°</div>
+      <h2 class="section-title text-gradient" data-i18n="sec_virtual_title">Peta Interaktif & Tur Virtual 360° Kaprabuan</h2>
+      <p class="section-desc" style="margin: 0 auto 2.5rem;" data-i18n="sec_virtual_desc">Klik pin titik lokasi dina Peta Kompleks Museum Prabu Geusan Ulun di handap pikeun njelajah Tur Virtual 360° resmi ti Pemkab Sumedang (virtualtour.sumedangkab.go.id).</p>
+    </div>
+
+    <!-- MAIN INTERACTIVE MAP CANVAS -->
+    <div class="map-tour-canvas" style="position: relative; border-radius: var(--radius-lg); overflow: hidden; border: 2px solid var(--border-gold); background: linear-gradient(rgba(7,23,18,0.75), rgba(7,23,18,0.85)), url('assets/images/hero_palace.png') center/cover no-repeat; box-shadow: var(--shadow-dark); margin-bottom: 2rem;">
+      
+      <!-- Top Control Bar with Mode Switcher & Direct Link -->
+      <div style="padding: 1.25rem 1.5rem; background: rgba(7,23,18,0.9); border-bottom: 1px solid var(--border-gold); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; backdrop-filter: blur(10px);">
+        <div>
+          <div style="font-family: var(--font-royal); color: var(--gold-light); font-size: 0.8rem; letter-spacing: 1.5px;"><i class="fas fa-map-marked-alt"></i> PETA KOMPLEKS MUSEUM & KERATON</div>
+          <h4 style="font-family: var(--font-heading); color: #FFF; font-size: 1.2rem; margin: 0.2rem 0 0;">Karaton Kaprabuan Sumedang Larang</h4>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <a href="https://virtualtour.sumedangkab.go.id/" target="_blank" rel="noopener" class="btn btn-gold" style="padding: 0.5rem 1.25rem; font-size: 0.85rem; display: inline-flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-vr-cardboard"></i> 
+            <span class="lang-text-su">Buka Tur 360° Resmi Pemkab Sumedang</span>
+            <span class="lang-text-id" style="display:none;">Buka Tur 360° Resmi Pemkab Sumedang</span>
+            <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- MAP INTERACTIVE HOTSPOTS CONTAINER -->
+      <div class="map-pins-container" style="position: relative; height: 440px; background: rgba(0,0,0,0.3);">
+        
+        <!-- Map Background Graphic Lines / SVG Grid overlay for map feel -->
+        <svg style="position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.25; pointer-events: none;" xmlns="http://www.w3.org/2000/svg">
+          <line x1='20%' y1='25%' x2='50%' y2='42%' stroke='#D4AF37' stroke-width='2' stroke-dasharray='6,6'/>
+<line x1='50%' y1='42%' x2='80%' y2='25%' stroke='#D4AF37' stroke-width='2' stroke-dasharray='6,6'/>
+<line x1='80%' y1='25%' x2='30%' y2='72%' stroke='#D4AF37' stroke-width='2' stroke-dasharray='6,6'/>
+<line x1='30%' y1='72%' x2='74%' y2='72%' stroke='#D4AF37' stroke-width='2' stroke-dasharray='6,6'/>
+        </svg>
+
+        <!-- DYNAMIC MAP PINS FROM DATABASE -->
+                  <div class="map-pin-item" style="position: absolute; top: 25%; left: 20%; transform: translate(-50%, -50%); z-index: 10;">
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/makam-cut-nyak-dien" target="_blank" rel="noopener" class="map-pin-btn active-pin" title="Makam Cut Nyak Dhien">
+              <i class="fas fa-monument"></i>
+              <span class="map-pin-label">1. Makam Cut Nyak Dhien</span>
+            </a>
+          </div>
+                  <div class="map-pin-item" style="position: absolute; top: 42%; left: 50%; transform: translate(-50%, -50%); z-index: 10;">
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/museum" target="_blank" rel="noopener" class="map-pin-btn active-pin" title="Museum Prabu Geusan Ulun Utama">
+              <i class="fas fa-landmark"></i>
+              <span class="map-pin-label">2. Museum Prabu Geusan Ulun Utama</span>
+            </a>
+          </div>
+                  <div class="map-pin-item" style="position: absolute; top: 25%; left: 80%; transform: translate(-50%, -50%); z-index: 10;">
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/makam-eyang-sugih" target="_blank" rel="noopener" class="map-pin-btn" title="Makam Pangeran Sugih">
+              <i class="fas fa-place-of-worship"></i>
+              <span class="map-pin-label">3. Makam Pangeran Sugih</span>
+            </a>
+          </div>
+                  <div class="map-pin-item" style="position: absolute; top: 72%; left: 30%; transform: translate(-50%, -50%); z-index: 10;">
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/gedung-srimaganti" target="_blank" rel="noopener" class="map-pin-btn" title="Gedung Srimanganti">
+              <i class="fas fa-archway"></i>
+              <span class="map-pin-label">4. Gedung Srimanganti</span>
+            </a>
+          </div>
+                  <div class="map-pin-item" style="position: absolute; top: 72%; left: 74%; transform: translate(-50%, -50%); z-index: 10;">
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/kereta-naga-paksi" target="_blank" rel="noopener" class="map-pin-btn" title="Kereta Naga Paksi">
+              <i class="fas fa-dragon"></i>
+              <span class="map-pin-label">5. Kereta Naga Paksi</span>
+            </a>
+          </div>
+              </div>
+    </div>
+
+    <!-- LOCATION CARDS GRID ACCORDING TO REAL SITE LOCATIONS (DYNAMIC CMS) -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin-top: 2rem;">
+                        <div class="card" style="margin: 0; background: var(--bg-surface); border: 1px solid var(--border-gold); transition: var(--transition);">
+            <div style="font-size: 0.75rem; color: var(--gold-light); font-weight: 700; margin-bottom: 0.4rem;">LOKASI 1</div>
+            <h4 style="font-family: var(--font-heading); color: #FFF; font-size: 1.15rem; margin-bottom: 0.4rem;">Makam Cut Nyak Dhien</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1rem;">
+              <span class="lang-text-su">Pasarean Pahlawan Nasional Cut Nyak Dhien di Gunung Puyuh, Sumedang. Tempat pangperangan pamungkas sarta pangreureuhan pahlawan wanoja ti Aceh.</span>
+              <span class="lang-text-id" style="display:none;">Makam Pahlawan Nasional Cut Nyak Dhien di Gunung Puyuh, Sumedang. Tempat peristirahatan terakhir pahlawan wanita dari Aceh.</span>
+            </p>
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/makam-cut-nyak-dien" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.85rem; width: 100%; justify-content: center;">
+              <i class="fas fa-monument"></i> Tur 360° Makam Cut Nyak Dhien            </a>
+          </div>
+                  <div class="card" style="margin: 0; background: var(--bg-surface); border: 1px solid var(--border-gold); transition: var(--transition);">
+            <div style="font-size: 0.75rem; color: var(--gold-light); font-weight: 700; margin-bottom: 0.4rem;">LOKASI 2</div>
+            <h4 style="font-family: var(--font-heading); color: #FFF; font-size: 1.15rem; margin-bottom: 0.4rem;">Museum Prabu Geusan Ulun Utama</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1rem;">
+              <span class="lang-text-su">Puseur Kompleks Museum Prabu Geusan Ulun nu nyimpen rupa-rupa artefak sajarah, Mahkota Binokasih, naskah lontar, sarta pusaka Karajaan Sumedang Larang.</span>
+              <span class="lang-text-id" style="display:none;">Pusat Kompleks Museum Prabu Geusan Ulun yang menyimpan berbagai artefak sejarah, Mahkota Binokasih, naskah lontar, serta pusaka Kerajaan Sumedang Larang.</span>
+            </p>
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/museum" target="_blank" rel="noopener" class="btn btn-gold" style="font-size: 0.8rem; padding: 0.4rem 0.85rem; width: 100%; justify-content: center;">
+              <i class="fas fa-landmark"></i> Tur 360° Museum Prabu Geusan Ulun Utama            </a>
+          </div>
+                  <div class="card" style="margin: 0; background: var(--bg-surface); border: 1px solid var(--border-gold); transition: var(--transition);">
+            <div style="font-size: 0.75rem; color: var(--gold-light); font-weight: 700; margin-bottom: 0.4rem;">LOKASI 3</div>
+            <h4 style="font-family: var(--font-heading); color: #FFF; font-size: 1.15rem; margin-bottom: 0.4rem;">Makam Pangeran Sugih</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1rem;">
+              <span class="lang-text-su">Kompleks Pasarean Pangeran Sugih (Pangeran Suria Kusumah Adinata), bupati legendaris Sumedang nu mashur wijaksana sarta dipikahormat ku wargi Pasundan.</span>
+              <span class="lang-text-id" style="display:none;">Kompleks Makam Pangeran Sugih (Pangeran Suria Kusumah Adinata), bupati legendaris Sumedang yang tersohor bijaksana dan dihormati masyarakat Pasundan.</span>
+            </p>
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/makam-eyang-sugih" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.85rem; width: 100%; justify-content: center;">
+              <i class="fas fa-place-of-worship"></i> Tur 360° Makam Pangeran Sugih            </a>
+          </div>
+                  <div class="card" style="margin: 0; background: var(--bg-surface); border: 1px solid var(--border-gold); transition: var(--transition);">
+            <div style="font-size: 0.75rem; color: var(--gold-light); font-weight: 700; margin-bottom: 0.4rem;">LOKASI 4</div>
+            <h4 style="font-family: var(--font-heading); color: #FFF; font-size: 1.15rem; margin-bottom: 0.4rem;">Gedung Srimanganti</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1rem;">
+              <span class="lang-text-su">Gedung cagar budaya pusaka Karaton Sumedang Larang taun 1706 Masehi, tempat paseban agung sarta upacara adat karajaan pasundan.</span>
+              <span class="lang-text-id" style="display:none;">Gedung cagar budaya pusaka Karaton Sumedang Larang tahun 1706 Masehi, tempat paseban agung serta upacara adat kerajaan pasundan.</span>
+            </p>
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/gedung-srimaganti" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.85rem; width: 100%; justify-content: center;">
+              <i class="fas fa-archway"></i> Tur 360° Gedung Srimanganti            </a>
+          </div>
+                  <div class="card" style="margin: 0; background: var(--bg-surface); border: 1px solid var(--border-gold); transition: var(--transition);">
+            <div style="font-size: 0.75rem; color: var(--gold-light); font-weight: 700; margin-bottom: 0.4rem;">LOKASI 5</div>
+            <h4 style="font-family: var(--font-heading); color: #FFF; font-size: 1.15rem; margin-bottom: 0.4rem;">Kereta Naga Paksi</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; margin-bottom: 1rem;">
+              <span class="lang-text-su">Kereta pusaka kencana legendaris Karaton Sumedang Larang kalawan ornamen sirah naga, jangjang manuk, sarta awak gajah pusaka karuhun.</span>
+              <span class="lang-text-id" style="display:none;">Kereta pusaka kencana legendaris Karaton Sumedang Larang dengan ornamen kepala naga, sayap burung, dan badan gajah pusaka leluhur.</span>
+            </p>
+            <a href="https://virtualtour.sumedangkab.go.id/tempat-wisata/kereta-naga-paksi" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 0.85rem; width: 100%; justify-content: center;">
+              <i class="fas fa-dragon"></i> Tur 360° Kereta Naga Paksi            </a>
+          </div>
+                  </div>
+  </section>
+
+  <!-- WARTA DETAIL READING MODAL -->
+  <div class="modal-backdrop" id="warta-modal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); z-index: 2000; overflow-y: auto; padding: 2rem 1rem;">
+    <div class="modal-dialog" style="max-width: 780px; margin: 2rem auto; background: var(--bg-surface); border: 2px solid var(--border-gold); border-radius: var(--radius-lg); box-shadow: 0 25px 50px rgba(0,0,0,0.8); overflow: hidden; position: relative;">
+      <!-- Close Button -->
+      <button type="button" id="close-warta-modal" class="modal-close" style="position: absolute; top: 1rem; right: 1rem; background: rgba(7,23,18,0.85); border: 1px solid var(--border-gold); color: #FFF; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; cursor: pointer; z-index: 10; transition: var(--transition);">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Modal Hero Image -->
+      <div style="position: relative; width: 100%; height: 320px; overflow: hidden; background: #071712;">
+        <img id="modal-warta-img" src="" alt="Warta Image" style="width: 100%; height: 100%; object-fit: cover;">
+        <div style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,23,18,0.95), transparent 70%);"></div>
+        <span id="modal-warta-category" style="position: absolute; bottom: 1.5rem; left: 1.5rem; background: var(--gold-primary); color: #071712; font-size: 0.8rem; font-weight: 700; padding: 4px 12px; border-radius: 50px;"></span>
+      </div>
+
+      <!-- Modal Content Body -->
+      <div style="padding: 1.75rem 2rem 2.5rem;">
+        <!-- Meta Details -->
+        <div style="display: flex; gap: 1.25rem; font-size: 0.82rem; color: var(--gold-light); margin-bottom: 0.85rem; flex-wrap: wrap;">
+          <span><i class="fas fa-calendar-alt"></i> <span id="modal-warta-date"></span></span>
+          <span><i class="fas fa-user-edit"></i> <span id="modal-warta-author"></span></span>
+          <span><i class="fas fa-university"></i> <span id="modal-warta-source"></span></span>
+        </div>
+
+        <!-- Title -->
+        <h2 id="modal-warta-title" style="font-family: var(--font-heading); color: #FFF; font-size: 1.6rem; line-height: 1.3; margin-bottom: 1.5rem;"></h2>
+
+        <!-- Article Text Content -->
+        <div id="modal-warta-body" style="color: var(--text-main); font-size: 0.95rem; line-height: 1.8; margin-bottom: 2rem; white-space: pre-line;"></div>
+
+        <!-- Video Liputan Section (if article has video) -->
+        <div id="modal-warta-video-wrap" style="display: none; margin-bottom: 2rem; background: rgba(0,0,0,0.5); border: 1px solid var(--border-gold); border-radius: var(--radius-md); padding: 1.25rem;">
+          <h4 style="font-family: var(--font-heading); color: var(--gold-light); font-size: 1.15rem; margin-bottom: 0.85rem; display: flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-play-circle" style="color: #E53E3E;"></i>
+            <span class="lang-text-su">Video Liputan Warta</span>
+            <span class="lang-text-id" style="display:none;">Video Liputan Berita</span>
+          </h4>
+          <div id="modal-warta-video-box" style="position: relative; width: 100%; border-radius: 6px; overflow: hidden; background: #000;"></div>
+        </div>
+
+        <!-- Multi-Photo Gallery Section (if article has multiple photos) -->
+        <div id="modal-warta-gallery-wrap" style="display: none; margin-bottom: 2rem; background: rgba(17,46,36,0.25); border: 1px dashed var(--border-gold); border-radius: var(--radius-md); padding: 1.25rem;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; flex-wrap: wrap; gap: 0.5rem;">
+            <h4 style="font-family: var(--font-heading); color: var(--gold-light); font-size: 1.15rem; margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+              <i class="fas fa-images"></i>
+              <span class="lang-text-su">Galeri Foto Warta</span>
+              <span class="lang-text-id" style="display:none;">Galeri Foto Berita</span>
+            </h4>
+            <span id="modal-warta-gallery-count" style="font-size: 0.8rem; color: var(--text-muted);"></span>
+          </div>
+          <p style="font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+            <span class="lang-text-su">Klik salah sahiji foto di handap pikeun ngarobih foto pintonan di luhur:</span>
+            <span class="lang-text-id" style="display:none;">Klik salah satu foto di bawah untuk mengubah foto tampilan di atas:</span>
+          </p>
+          <div id="modal-warta-gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.75rem;"></div>
+        </div>
+
+        <!-- Share & Close Footer -->
+        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(212,175,55,0.25); padding-top: 1.25rem; flex-wrap: wrap; gap: 1rem;">
+          <div style="display: flex; align-items: center; gap: 0.6rem;">
+            <span style="font-size: 0.8rem; color: var(--text-muted);"><i class="fas fa-share-alt"></i> Bagikeun:</span>
+            <a id="share-wa" href="#" target="_blank" rel="noopener" class="btn btn-secondary" style="padding: 0.35rem 0.75rem; font-size: 0.78rem;"><i class="fab fa-whatsapp"></i> WA</a>
+            <a id="share-fb" href="#" target="_blank" rel="noopener" class="btn btn-secondary" style="padding: 0.35rem 0.75rem; font-size: 0.78rem;"><i class="fab fa-facebook"></i> FB</a>
+          </div>
+
+          <button type="button" id="btn-close-warta" class="btn btn-gold modal-close" style="padding: 0.45rem 1.25rem; font-size: 0.85rem;">
+            <i class="fas fa-check"></i> <span class="lang-text-su">Tutup Warta</span><span class="lang-text-id" style="display:none;">Tutup Berita</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       10. E-TICKETING RESERVATION SECTION
+       ========================================================================== -->
+  <section id="tiket" style="background: var(--bg-surface);">
+    <div class="container">
+      <div style="text-align: center;">
+        <div class="section-tag" data-i18n="sec_tiket_tag">RESERVASI ONLINE</div>
+        <h2 class="section-title text-gradient" data-i18n="sec_tiket_title">Pesan Tiket Kunjungan Kaprabuan</h2>
+        <p class="section-desc" style="margin: 0 auto 3rem;" data-i18n="sec_tiket_desc">Pilih kaping jeung jumlah tiket pikeun ngadatangan Museum jeung Kaprabuan Sumedang Larang.</p>
+      </div>
+
+      <div class="ticketing-card">
+        <form id="ticket-form">
+          <div class="form-group">
+            <label data-i18n="lbl_nama">Wasta Lengkap</label>
+            <input type="text" id="visitor-name" class="form-control" placeholder="Pamiarsa / Wasta Lengkap" required>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="lbl_email">Alamat Email</label>
+            <input type="email" id="visitor-email" class="form-control" placeholder="nama@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="lbl_kaping">Kaping Kunjungan</label>
+            <input type="date" id="visit-date" class="form-control" required>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="lbl_kategori">Kategori Tiket</label>
+            <select id="ticket-category" class="form-control">
+              <option value="wni" data-i18n="opt_wni">Warga Nagara Indonesia (WNI) - Rp 25.000</option>
+              <option value="wna" data-i18n="opt_wnan">Warga Nagara Asing (WNA) - Rp 75.000</option>
+              <option value="pelajar" data-i18n="opt_pelajar">Pelajar / Mahasiswa - Rp 15.000</option>
+              <option value="vvip" data-i18n="opt_vvip">VVIP Guided Heritage Tour - Rp 150.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="lbl_jumlah">Jumlah Tiket</label>
+            <input type="number" id="ticket-quantity" class="form-control" value="1" min="1" max="20" required>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 1rem;">
+            <i class="fas fa-qrcode"></i> <span data-i18n="btn_bayar">Konfirmasi & Kumpulkeun Tiket</span>
+          </button>
+        </form>
+
+        <div class="summary-box">
+          <div>
+            <h4 style="font-family: var(--font-royal); color: var(--gold-light); margin-bottom: 1.5rem;" data-i18n="lbl_ringkasan">Ringkasan Pemesanan</h4>
+            <div class="summary-row">
+              <span data-i18n="lbl_subtotal">Biaya per Tiket</span>
+              <span id="ticket-subtotal">Rp 25.000</span>
+            </div>
+            <div class="summary-row">
+              <span>Biaya Layanan Admin</span>
+              <span>Gratis</span>
+            </div>
+            <div class="summary-row total">
+              <span data-i18n="lbl_total">Total Biaya</span>
+              <span id="ticket-total">Rp 25.000</span>
+            </div>
+          </div>
+
+          <div style="background: rgba(212,175,55,0.08); padding: 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; color: var(--text-muted); margin-top: 2rem;">
+            <i class="fas fa-info-circle" style="color: var(--gold-light);"></i> E-Ticket bakal dikirimkeun sacara otomatis sarta tiasa didownload saatos konfirmasi.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. MODAL DIALOGS
+       ========================================================================== -->
+  <!-- Pop-Up Iklan & Event Banner Resmi Kaprabuan -->
+      <div id="site-event-popup" class="site-popup-backdrop" 
+         data-popup-id="1"
+         data-show-once="0"
+         role="dialog" aria-modal="true" style="display: none;">
+      <div class="site-popup-container">
+        <!-- Floating Close Button (X) -->
+        <button type="button" class="site-popup-close" id="btn-close-site-popup" title="Tutup Pop-Up" aria-label="Tutup Pop-Up">
+          <i class="fas fa-times"></i>
+        </button>
+
+        <div class="site-popup-inner">
+          <div class="site-popup-media">
+                          <img src="uploads/popup/popup_farisya_batik_malaysia.jpg" alt="Dukungan Farisya Ana - Festival &amp; Konferensi Batik di Malaysia" class="site-popup-img">
+                      </div>
+
+          <div class="site-popup-footer">
+                        <button type="button" class="btn btn-secondary site-popup-dismiss" id="btn-dismiss-site-popup">
+              <i class="fas fa-check"></i> <span class="lang-text-su">Tutup Informasi</span><span class="lang-text-id" style="display:none;">Tutup Informasi</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+  <!-- ==========================================================================
+       MODAL: FORM KINTUN KONTEN PENGUNJUNG (UPLOAD & VERIFIKASI)
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modal-submit-content" role="dialog" aria-modal="true" style="overflow-y: auto;">
+    <div class="modal-content modal-content-lg" style="max-width: 680px; text-align: left; padding: 2rem; max-height: 90vh; overflow-y: auto; margin: auto;">
+      <button class="modal-close" id="btn-close-submit-modal" type="button">&times;</button>
+      
+      <!-- Normal Form View -->
+      <div id="submit-form-view">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+          <div style="width: 40px; height: 40px; border-radius: 50%; background: rgba(212,175,55,0.15); display: flex; align-items: center; justify-content: center; color: var(--gold-light); font-size: 1.1rem; border: 1px solid var(--border-gold);">
+            <i class="fas fa-feather-alt"></i>
+          </div>
+          <div>
+            <span style="font-family: var(--font-royal); font-size: 0.75rem; letter-spacing: 2px; color: var(--gold-light); display: block;">KABUYUTAN & PARTISIPASI WARGI</span>
+            <h3 style="font-family: var(--font-heading); color: #FFF; font-size: 1.35rem; margin: 0;">
+              <span class="lang-text-su">Kintun Kontén Budaya</span>
+              <span class="lang-text-id" style="display:none;">Kirim Konten Budaya & Kabuyutan</span>
+            </h3>
+          </div>
+        </div>
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5;">
+          <span class="lang-text-su">Sadaya kontén anu kakintun bakal ditalungtik & diverifikasi ku Tim Kurator Kaprabuan sateuacan ditayangkeun resmi dina ramatloka ieu.</span>
+          <span class="lang-text-id" style="display:none;">Setiap konten yang dikirimkan akan ditinjau dan diverifikasi kelayakannya oleh Tim Kurator Kaprabuan sebelum diterbitkan secara resmi di website ini.</span>
+        </p>
+
+        <form id="form-visitor-submit" enctype="multipart/form-data">
+          <!-- Category Selection -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fas fa-layer-group"></i> Kategori Kontén <span style="color: var(--danger);">*</span>
+            </label>
+            <select name="target_category" id="submit-target-category" class="form-input-control" required style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+              <option value="warta">📰 Warta & Berita (Kagiatan / Tulisan Budaya)</option>
+              <option value="artefak">🗡️ Koleksi Pusaka & Artefak (Senjata, Busana, Naskah Lontar)</option>
+              <option value="video">🎬 Video Dokumenter & Kasenian (Tautan YouTube)</option>
+              <option value="wirausaha">🛍️ Kewirausahaan Adat (Produk Khas & UMKM Pasundan)</option>
+            </select>
+          </div>
+
+          <!-- Dynamic Subcategory / Specific Details -->
+          <div style="margin-bottom: 1.25rem;" id="submit-subcategory-group">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;" id="label-sub-category">
+              <i class="fas fa-tag"></i> Sub-Kategori / Topik
+            </label>
+            <input type="text" name="sub_category" id="submit-sub-category" placeholder="Contoh: Upacara Adat, Senjata Tradisional, Seni Tari, Batik Khas" class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+          </div>
+
+          <!-- Title -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fas fa-heading"></i> Judul Kontén / Nami Pusaka / Nami Produk <span style="color: var(--danger);">*</span>
+            </label>
+            <input type="text" name="title" id="submit-title" required placeholder="Tuliskan judul anu écés tur merenah..." class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+          </div>
+
+          <!-- Author Info Grid (2 Columns) -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.25rem;">
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+                <i class="fas fa-user"></i> Wasta / Nama Lengkap <span style="color: var(--danger);">*</span>
+              </label>
+              <input type="text" name="author_name" id="submit-author-name" required placeholder="Nama pengirim..." class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+            </div>
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+                <i class="fab fa-whatsapp"></i> No. WhatsApp / Telepon <span style="color: var(--danger);">*</span>
+              </label>
+              <input type="text" name="author_phone" id="submit-author-phone" required placeholder="Contoh: 081234567890" class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+            </div>
+          </div>
+
+          <!-- Email (Optional) -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fas fa-envelope"></i> Alamat Email (Pilihan)
+            </label>
+            <input type="email" name="author_email" id="submit-author-email" placeholder="contoh@domain.com" class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+          </div>
+
+          <!-- Description / Full Content -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fas fa-align-left"></i> Eusi Kontén / Katerangan Lengkap <span style="color: var(--danger);">*</span>
+            </label>
+            <textarea name="description" id="submit-description" required rows="5" placeholder="Tuliskan katerangan sajarah, carita pusaka, liputan warta, atanapi spesifikasi produk sacara teleb..." class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem; line-height: 1.5; resize: vertical;"></textarea>
+          </div>
+
+          <!-- Image Upload with Live Preview -->
+          <div style="margin-bottom: 1.25rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fas fa-camera"></i> Unggah Dokumén Poto / Gambar Utama (JPG, PNG, WEBP)
+            </label>
+            <div class="upload-dropzone" id="dropzone-visitor-submit" style="border: 2px dashed var(--border-gold); border-radius: 8px; padding: 1.5rem; text-align: center; background: rgba(0,0,0,0.2); cursor: pointer; transition: all 0.2s;">
+              <input type="file" name="image_file" id="submit-image-file" accept="image/jpeg,image/png,image/webp,image/gif" style="display: none;">
+              <i class="fas fa-cloud-upload-alt" style="font-size: 2.2rem; color: var(--gold-light); margin-bottom: 0.5rem; display: block;"></i>
+              <div style="font-size: 0.85rem; color: var(--text-main); font-weight: 600;" id="dropzone-text">Pencét atanapi gusur poto ka dieu pikeun unggah</div>
+              <div style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Format disarankeun: JPG/PNG/WEBP (Maksimal 5MB)</div>
+            </div>
+            <!-- Live Preview -->
+            <div id="submit-image-preview-wrap" style="display: none; margin-top: 0.75rem; position: relative;">
+              <img id="submit-image-preview" src="" alt="Preview" style="max-height: 180px; border-radius: 8px; border: 1px solid var(--border-gold); object-fit: cover;">
+              <button type="button" id="btn-remove-preview" style="position: absolute; top: 6px; left: 6px; background: rgba(229,62,62,0.85); color: #FFF; border: none; border-radius: 50%; width: 26px; height: 26px; cursor: pointer; display: flex; align-items: center; justify-content: center;"><i class="fas fa-times"></i></button>
+            </div>
+          </div>
+
+          <!-- YouTube Video URL -->
+          <div style="margin-bottom: 1.25rem;" id="submit-video-group">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fab fa-youtube"></i> Tautan / Link Video YouTube (Pilihan)
+            </label>
+            <input type="url" name="video_url" id="submit-video-url" placeholder="https://www.youtube.com/watch?v=..." class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+          </div>
+
+          <!-- Source & Attribution -->
+          <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.4rem;">
+              <i class="fas fa-certificate"></i> Sumber Dokumén / Hak Cipta / Asal Koleksi
+            </label>
+            <input type="text" name="source_attribution" id="submit-source" placeholder="Contoh: Koleksi Kulawarga, Dokuméntasi Sanggar, dsb." class="form-input-control" style="width: 100%; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+          </div>
+
+                    <!-- Slide Puzzle CAPTCHA Security Verification -->
+          <div class="form-group captcha-section-group" style="margin-bottom: 1.5rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; color: var(--gold-light); margin-bottom: 0.5rem;">
+              <i class="fas fa-shield-alt"></i> 
+              <span class="lang-text-su">Verifikasi Kaamanan (Geser Gambar)</span>
+              <span class="lang-text-id" style="display:none;">Verifikasi Keamanan (Geser Gambar)</span>
+              <span style="color: var(--danger);">*</span>
+            </label>
+            <div class="captcha-wrap">
+              <div class="captcha-box">
+                <canvas id="visitorCaptchaBg" width="320" height="140"></canvas>
+                <canvas id="visitorCaptchaPiece" width="320" height="140"></canvas>
+                <button type="button" class="captcha-refresh-btn" id="visitorCaptchaRefresh" title="Acak Gambar Verifikasi">
+                  <i class="fas fa-sync-alt"></i>
+                </button>
+              </div>
+              <div class="captcha-slider-track" id="visitorSliderTrack">
+                <div class="captcha-slider-bar" id="visitorSliderBar"></div>
+                <span class="captcha-slider-text" id="visitorSliderText">Geser pikeun nyocogkeun gambar ➔</span>
+                <div class="captcha-slider-btn" id="visitorSliderBtn">
+                  <i class="fas fa-arrow-right" id="visitorSliderIcon"></i>
+                </div>
+              </div>
+            </div>
+            <input type="hidden" name="captcha_verified" id="visitorCaptchaVerified" value="0">
+          </div>
+
+          <!-- Agreement Checkbox -->
+          <div style="margin-bottom: 1.5rem; display: flex; gap: 0.6rem; align-items: flex-start;">
+            <input type="checkbox" id="submit-agreement" required style="margin-top: 3px; accent-color: var(--gold-primary);">
+            <label for="submit-agreement" style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.4;">
+              Kuring nyatakeun yén ieu data/kontén téh leres, sopan, ngajénan adat istiadat, henteu ngandung unsur SARA atanapi hoax, sarta siap dipariksa kelayakanna ku Pengurus Kaprabuan Sumedang Larang.
+            </label>
+          </div>
+
+          <!-- Error Alert Banner -->
+          <div id="submit-error-banner" style="display: none; background: rgba(229,62,62,0.15); border: 1px solid var(--danger); color: #FEB2B2; padding: 0.85rem 1rem; border-radius: 8px; font-size: 0.85rem; margin-bottom: 1.25rem;"></div>
+
+          <!-- Submit Button -->
+          <button type="submit" id="btn-submit-action" class="btn btn-gold" disabled style="width: 100%; justify-content: center; padding: 0.85rem; font-size: 0.95rem; font-weight: 700; border-radius: 8px; cursor: pointer;">
+            <i class="fas fa-paper-plane"></i> <span>Kintun Kontén Pikeun Diverifikasi</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Success View (Shown after API response) -->
+      <div id="submit-success-view" style="display: none; text-align: center; padding: 1.5rem 0;">
+        <div style="width: 65px; height: 65px; border-radius: 50%; background: rgba(56, 161, 105, 0.2); border: 2px solid #48BB78; display: flex; align-items: center; justify-content: center; color: #48BB78; font-size: 2rem; margin: 0 auto 1.25rem;">
+          <i class="fas fa-check"></i>
+        </div>
+        <div style="font-family: var(--font-royal); font-size: 0.85rem; color: var(--gold-light); letter-spacing: 2px; margin-bottom: 0.35rem;">KIRIMAN PARANTOS KARIPIK</div>
+        <h3 style="font-family: var(--font-heading); color: #FFF; font-size: 1.5rem; margin-bottom: 0.75rem;">Hatur Nuhun, Kontén Hasil Kakintun!</h3>
+        <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; max-width: 480px; margin: 0 auto 1.5rem;" id="submit-success-msg">
+          Kiriman anjeun parantos asup kana antrean kurasi. Simpen Kode Registrasi ieu pikeun mariksa status verifikasi tayang.
+        </p>
+
+        <!-- Tracking Code Card -->
+        <div style="background: rgba(0,0,0,0.4); border: 1.5px dashed var(--gold-primary); border-radius: 12px; padding: 1.25rem; max-width: 380px; margin: 0 auto 1.5rem;">
+          <div style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">Kode Registrasi & Tracking:</div>
+          <div id="submit-tracking-code-display" style="font-family: monospace; font-size: 1.8rem; font-weight: 700; color: var(--gold-light); margin: 0.5rem 0; letter-spacing: 3px;">KTR-000000</div>
+          <button type="button" id="btn-copy-tracking-code" class="btn btn-secondary btn-sm" style="font-size: 0.78rem; padding: 0.35rem 0.9rem; border-radius: 50px;">
+            <i class="fas fa-copy"></i> Salin Kode
+          </button>
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
+          <button type="button" id="btn-track-now" class="btn btn-gold" style="padding: 0.65rem 1.5rem; font-size: 0.88rem; border-radius: 50px;">
+            <i class="fas fa-search"></i> Lacak Status Ayeuna
+          </button>
+          <button type="button" class="btn btn-secondary modal-close-btn" style="padding: 0.65rem 1.25rem; font-size: 0.88rem; border-radius: 50px;">
+            Tutup
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL: LACAK STATUS VERIFIKASI KONTEN
+       ========================================================================== -->
+  <div class="modal-backdrop" id="modal-track-content" role="dialog" aria-modal="true">
+    <div class="modal-content" style="max-width: 520px; text-align: left; padding: 2rem;">
+      <button class="modal-close" id="btn-close-track-modal" type="button">&times;</button>
+      
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+        <div style="width: 38px; height: 38px; border-radius: 50%; background: rgba(212,175,55,0.15); display: flex; align-items: center; justify-content: center; color: var(--gold-light); font-size: 1rem; border: 1px solid var(--border-gold);">
+          <i class="fas fa-search"></i>
+        </div>
+        <div>
+          <span style="font-family: var(--font-royal); font-size: 0.75rem; letter-spacing: 2px; color: var(--gold-light); display: block;">STATUS VERIFIKASI</span>
+          <h3 style="font-family: var(--font-heading); color: #FFF; font-size: 1.3rem; margin: 0;">Lacak Kiriman Kontén</h3>
+        </div>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.25rem;">
+        Lebetkeun Kode Registrasi (KTR-XXXXXX) atanapi Nomor WhatsApp anu dianggo nalika ngintunkeun kontén.
+      </p>
+
+      <form id="form-visitor-track" style="margin-bottom: 1.25rem;">
+        <div style="display: flex; gap: 0.5rem;">
+          <input type="text" id="track-query-input" required placeholder="Contoh: KTR-123456 atau 0812..." class="form-input-control" style="flex: 1; padding: 0.75rem 1rem; background: var(--bg-surface); border: 1px solid var(--border-gold); border-radius: 8px; color: var(--text-main); font-size: 0.9rem;">
+          <button type="submit" id="btn-track-submit" class="btn btn-gold" style="padding: 0.75rem 1.25rem; font-weight: 600; border-radius: 8px; cursor: pointer; white-space: nowrap;">
+            <i class="fas fa-search"></i> Cari
+          </button>
+        </div>
+      </form>
+
+      <!-- Search Result Display Box -->
+      <div id="track-result-box" style="display: none;"></div>
+    </div>
+  </div>
+
+  <!-- Artifact Detail Modal -->
+  <div class="modal-backdrop" id="artifact-modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <img id="art-modal-img" src="" alt="Artifact Detail" style="width: 100%; height: 220px; object-fit: cover; border-radius: var(--radius-md); margin-bottom: 1.5rem;">
+      <h3 id="art-modal-title" style="font-family: var(--font-heading); color: var(--gold-light); margin-bottom: 0.5rem;">Title</h3>
+      <p id="art-modal-desc" style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.7; margin-bottom: 1rem;">Description</p>
+      
+      <div id="art-modal-sources" style="padding-top: 1rem; border-top: 1px solid rgba(212,175,55,0.2); font-size: 0.85rem;">
+        <div style="color: var(--text-muted); margin-bottom: 0.4rem;">
+          <i class="fas fa-camera" style="color: var(--gold-light);"></i> <strong>Hak Cipta / Sumber Foto:</strong> <span id="art-modal-img-source" style="color: var(--text-main);"></span>
+        </div>
+        <div id="art-modal-article-wrap" style="color: var(--text-muted);">
+          <i class="fas fa-newspaper" style="color: var(--gold-light);"></i> <strong>Artikel & Berita Referensi:</strong> 
+          <a id="art-modal-article-link" href="#" target="_blank" rel="noopener" style="color: var(--gold-light); text-decoration: underline;">Buka Berita / Artikel <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QR Code E-Ticket Modal -->
+  <div class="modal-backdrop" id="ticket-modal">
+    <div class="modal-content" style="text-align: center;">
+      <button class="modal-close">&times;</button>
+      <div style="font-family: var(--font-royal); color: var(--gold-light); font-size: 0.9rem; letter-spacing: 2px;">E-TICKET KUNJUNGAN</div>
+      <h3 style="font-family: var(--font-heading); margin-bottom: 1rem;">Kaprabuan Sumedang Larang</h3>
+
+      <div class="ticket-pass">
+        <div style="font-size: 0.85rem; color: var(--text-muted);">KODE RESERVASI</div>
+        <div id="modal-pass-code" style="font-family: var(--font-royal); font-size: 1.5rem; color: var(--gold-light); font-weight: 700; margin-bottom: 1rem;">KSL-849201</div>
+
+        <div id="modal-qr-container"></div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; text-align: left; margin-top: 1.5rem; font-size: 0.85rem;">
+          <div>
+            <div style="color: var(--text-muted);">PAMIARSA</div>
+            <strong id="modal-pass-name" style="color: var(--text-main);">Wasta</strong>
+          </div>
+          <div>
+            <div style="color: var(--text-muted);">KAPING</div>
+            <strong id="modal-pass-date" style="color: var(--text-main);">Date</strong>
+          </div>
+          <div style="grid-column: span 2;">
+            <div style="color: var(--text-muted);">PAKET TIKET</div>
+            <strong id="modal-pass-qty" style="color: var(--text-main);">1 Tiket</strong>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary" onclick="window.print()" style="margin-top: 1.5rem; width: 100%; justify-content: center;">
+        <i class="fas fa-print"></i> Cetak / Download E-Ticket
+      </button>
+    </div>
+  </div>
+
+  <!-- Donation E-Receipt Modal -->
+  <div class="modal-backdrop" id="donation-modal">
+    <div class="modal-content" style="text-align: center;">
+      <button class="modal-close">&times;</button>
+      <div style="font-family: var(--font-royal); color: var(--gold-light); font-size: 0.85rem; letter-spacing: 2px;">KODE TRACKING UNIK DONASI</div>
+      <h3 style="font-family: var(--font-heading); margin-bottom: 0.5rem;">Yayasan Pemangku Adat Kaprabuan Sumedang</h3>
+      <p style="font-size: 0.85rem; color: var(--text-muted);">Bukti transfer berhasil di-upload. Gunakeun Kode Unik di handap pikeun tracking panggunaan dana anjeun.</p>
+
+      <div class="ticket-pass">
+        <div style="font-size: 0.85rem; color: var(--text-muted);">KODE TRACKING DONASI UNIK</div>
+        <div id="modal-donation-code" style="font-family: var(--font-royal); font-size: 1.8rem; color: var(--gold-light); font-weight: 900; margin-bottom: 1rem;">DON-849201</div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; text-align: left; margin-top: 1rem; font-size: 0.85rem;">
+          <div>
+            <div style="color: var(--text-muted);">DONATUR</div>
+            <strong id="modal-donor-name" style="color: var(--text-main);">Nama</strong>
+          </div>
+          <div>
+            <div style="color: var(--text-muted);">NOMINAL</div>
+            <strong id="modal-donor-amount" style="color: var(--gold-light);">Rp 50.000</strong>
+          </div>
+          <div style="grid-column: span 2;">
+            <div style="color: var(--text-muted);">BANK TUJUAN</div>
+            <strong style="color: var(--text-main);">Bank BRI - 135001000070560 (YAYASAN PEMANGKU ADAT)</strong>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary" onclick="window.print()" style="margin-top: 1.5rem; width: 100%; justify-content: center;">
+        <i class="fas fa-download"></i> Cetak / Download Bukti Kirim Donasi
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       11. AMBIENT AUDIO FLOATING WIDGET
+       ========================================================================== -->
+  <div class="audio-widget" id="audio-widget">
+    <div class="soundwave paused" id="soundwave-anim">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <span style="font-size: 0.8rem; font-weight: 600; color: var(--gold-light);">Gamelan Sari Oneng</span>
+    <button class="btn-icon" id="audio-toggle-btn" style="width: 32px; height: 32px;" title="Putar Musik Ambience">
+      <i class="fas fa-volume-mute"></i>
+    </button>
+  </div>
+
+  <!-- ==========================================================================
+       12. FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.85rem;">
+          <img src="assets/images/logo_kaprabuan.png" alt="Logo Kaprabuan" style="width: 38px; height: 44px; object-fit: contain; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.5));">
+          <h3 class="font-royal" data-i18n="brand_title" style="margin: 0;">KAPRABUAN SUMEDANG</h3>
+        </div>
+        <p data-i18n="foot_tagline">Yayasan Pemangku Adat Kaprabuan Sumedang — Puseur Pelestarian Budaya jeung Sajarah Pasundan.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="foot_links">Tumbu Gancang</h4>
+        <ul class="footer-links">
+                      <li>
+              <a href="#beranda">
+                <span class="lang-text-su">Beranda</span>
+                <span class="lang-text-id" style="display: none;">Beranda</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#sejarah">
+                <span class="lang-text-su">Tatah Sejarah</span>
+                <span class="lang-text-id" style="display: none;">Jejak Sejarah</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#artefak">
+                <span class="lang-text-su">Kabuyutan &amp; Warta</span>
+                <span class="lang-text-id" style="display: none;">Kabuyutan &amp; Warta</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#video-dokumenter">
+                <span class="lang-text-su">Warta Video</span>
+                <span class="lang-text-id" style="display: none;">Dokumenter Video</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#wirausaha">
+                <span class="lang-text-su">Kewirausahaan</span>
+                <span class="lang-text-id" style="display: none;">Kewirausahaan</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#donasi">
+                <span class="lang-text-su">Donasi &amp; Dukungan</span>
+                <span class="lang-text-id" style="display: none;">Donasi &amp; Dukungan</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#virtual-tour">
+                <span class="lang-text-su">Tur Virtual</span>
+                <span class="lang-text-id" style="display: none;">Tur Virtual</span>
+              </a>
+            </li>
+                      <li>
+              <a href="#tiket">
+                <span class="lang-text-su">Tiket Kunjungan</span>
+                <span class="lang-text-id" style="display: none;">Tiket Kunjungan</span>
+              </a>
+            </li>
+                  </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="foot_hours">Jam Buka Kaprabuan</h4>
+        <p style="font-size: 0.9rem; white-space: pre-line;" data-i18n="foot_hours_text">Salasa - Minggu: 08.00 - 16.00 WIB&#10;Senen: Tutup (Perawatan Museum & Pusaka)</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak & Sosmed</h4>
+        <p style="font-size: 0.9rem; margin-bottom: 1rem;"><i class="fas fa-map-marker-alt" style="color: var(--gold-light);"></i> Jl. Prabu Geusan Ulun No. 39, Sumedang</p>
+        <div style="display: flex; gap: 0.75rem;">
+          <a href="#" class="btn-icon" style="width: 36px; height: 36px;"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="btn-icon" style="width: 36px; height: 36px;"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="btn-icon" style="width: 36px; height: 36px;"><i class="fab fa-facebook"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-i18n="foot_copy">© 2026 Yayasan Pemangku Adat Kaprabuan Sumedang. Sadaya hak ditangtayungan.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/audio.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
